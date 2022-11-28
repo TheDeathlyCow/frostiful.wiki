@@ -22,4 +22,4 @@ Being on fire provides `10` warmth each tick by default. This value is configura
 
 ## Unable to freeze
 
-Some entities cannot freeze. This includes spectators and creative mode players, as well as any entity type that belongs to the tag `frostiful:freeze_immune`. This tag by default includes the following entries: `#minecraft:freeze_immune_entity_types`, `minecraft:wither`, `minecraft:ender_dragon`, `minecraft:warden`, and `#c:bosses`. 
+Some entities cannot freeze. This includes spectators and creative mode players, as well as any entity type that belongs to the tag `frostiful:freeze_immune`. This tag by default includes the following entries: `#minecraft:freeze_immune_entity_types`, `minecraft:wither`, `minecraft:ender_dragon`, `minecraft:warden`, and `#c:bosses`. Any entity that cannot freeze will gain `100` warmth per tick (configurable).
