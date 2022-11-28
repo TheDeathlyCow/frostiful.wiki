@@ -18,7 +18,7 @@ warmth = warmth_per_light_level* = (light_level - min_light_level**)
 
 ## Sun Lichen
 
-Sun lichen provides some warmth when stepped on to help players in the early game. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
+Sun lichen provides some warmth when stepped on to help players in the early game not immediately freeze to death in snowy biomes. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
 
 ## Being On Fire
 
