@@ -3,3 +3,7 @@
 # How to not die 
 
 **You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and any other block that produces a light level of 7 or higher. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
+
+# Other stuff
+
+This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
