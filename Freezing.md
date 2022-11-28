@@ -16,6 +16,10 @@ warmth = warmth_per_light_level* = (light_level - min_light_level**)
 
 \*\* This value depends on the time: During the day it is `7`, and at night it is `9`. Both values are also configurable.
 
+## Sun Lichen
+
+Sun lichen provides some warmth when stepped on to help players in the early game. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
+
 ## Being On Fire
 
 Being on fire provides `10` warmth each tick by default. This value is configurable. 
