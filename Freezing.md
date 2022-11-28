@@ -1,6 +1,32 @@
+# Freezing
+
+The Freezing mechanic of powder snow has been pretty much completely reworked: freezing can now come from many different sources, not just powder snow; and it is also much more difficult to warm up again. There are also some new effects associated with the cold beyond damage and slowing to make it more punishing. However, there are new ways of protecting yourself against the cold. The system is also highly configurable, and pretty much all of the numbers can be changed to suit your liking.
+
+# Freezing Data
+
+The `TicksFrozen` NBT field of entities is used for this system. However, it is now affected by a new attribute called Max frost (ID is `frostiful:generic.max_frost`). The number of freezing ticks that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as being able to act as a multiplier of the vanilla amount that an entity can have. Entities without this attribute (which is all non-living entities such as boats) still can only have the default maximum of 140 freezing ticks. 
+
+# Freezing Effects
+
+## Game effects
+
+
+
+## HUD
+
+
+
+# Frost Resistance
 
 # Freezing Sources
 
+## Powder Snow
+
+## Passive Freezing
+
+## Frost Tipped Arrows
+
+## Enervation
 
 # Heat Sources
 
@@ -20,7 +46,7 @@ warmth = warmth_per_light_level* = (light_level - min_light_level**)
 
 Sun lichen provides some warmth when stepped on to help players in the early game not immediately freeze to death in snowy biomes. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
 
-## Enervation
+## Enervation (again!)
 
 The Enervation enchantment provides some warmth when used to strike enemies. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
 
