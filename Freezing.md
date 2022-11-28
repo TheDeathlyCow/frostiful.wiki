@@ -8,11 +8,29 @@ The `TicksFrozen` NBT field of entities is used for this system. However, it is 
 
 # Freezing Effects
 
+As entities get colder, different effects will begin to appear on them.
+
 ## Game effects
 
+A cold entity's movement speed will be modified according to the formula:
+
+```
+speed_modifier = -0.05 * current_freeze_scale
+```
+
+Where `current_freeze_scale` is a number between 0 and 1 representing how cold the player is as a percentage of their max frost. This is unchanged from vanilla.
 
 
-## HUD
+Entities will also get the following status effects at different percentages of their freezing tick scale:
+
+* Weakness I at 50%
+* Mining Fatigue I at 75%
+* Weakness II at 100%
+* Mining Fatigue II at 100%
+
+These status effects are not currently configurable, but they will be in some manner eventually. 
+
+## Visual effects
 
 
 
