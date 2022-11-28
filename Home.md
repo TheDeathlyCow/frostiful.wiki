@@ -4,6 +4,14 @@
 
 **You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and any other block that produces a light level of 7 or higher. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
 
-# Other stuff
+# Configuration
 
 This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
+
+# Compatibility
+
+Known compatibility issues and potential workarounds/fixes will be listed here as they become known.
+
+| Mod Name | Compatibility Fix                                                                                     |
+|----------|-------------------------------------------------------------------------------------------------------|
+| Lithium  | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`. |
