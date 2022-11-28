@@ -12,6 +12,8 @@ As entities get colder, different effects will begin to appear on them.
 
 ## Game effects
 
+### Slowness
+
 A cold entity's movement speed will be modified according to the formula:
 
 ```
@@ -20,6 +22,7 @@ speed_modifier = -0.05 * current_freeze_scale
 
 Where `current_freeze_scale` is a number between 0 and 1 representing how cold the player is as a percentage of their max frost. This is unchanged from vanilla.
 
+### Status Effects
 
 Entities will also get the following status effects at different percentages of their freezing tick scale:
 
@@ -32,7 +35,17 @@ These status effects are not currently configurable, but they will be in some ma
 
 ## Visual effects
 
+### Powder Snow Outline
 
+The Powder Snow Outline (the frosty effect on your screen when you're in powder snow) does not render as soon as you have any freezing ticks. Instead, by default, it will begin rendering at a 50% freezing scale. However, this is configurable.
+
+### Cold Heart Overlay
+
+Your freezing scale is displayed in a more numerically quantifiable way on top of your health bar as 'cold hearts'. This scales with your max health, up to a maximum of 10 hearts. This can be disabled via config.
+
+### Shaking
+
+When an entity's freezing scale is at or above 50%, they will begin to shake. This is configurable.
 
 # Frost Resistance
 
