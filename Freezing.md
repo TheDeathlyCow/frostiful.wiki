@@ -47,13 +47,17 @@ The Powder Snow Outline (the frosty effect on your screen when you're in powder 
 
 Your freezing scale is displayed in a more numerically quantifiable way on top of your health bar as 'cold hearts'. This scales with your max health, up to a maximum of 10 hearts. This can be disabled by clients via config.
 
+![Image of the cold heart overlay](https://i.gyazo.com/007a2775e115aaede981d8de5cefaa8c.png)
+
+The cold heart overlay. 
+
 ### Freezing Heart Overlay
 
 As in vanilla, when a player reaches their maximum frost, their hearts will turn completely blue.
 
 ### Shaking
 
-When an entity's freezing scale is at or above 50%, they will begin to shake. This percentage is configurable (in Vanilla, it is 100%).
+When an entity's freezing scale is at or above 75%, they will begin to shake. This percentage is configurable (in Vanilla, it is 100%).
 
 # Frost Resistance
 
