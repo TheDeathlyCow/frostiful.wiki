@@ -20,6 +20,10 @@ warmth = warmth_per_light_level* = (light_level - min_light_level**)
 
 Sun lichen provides some warmth when stepped on to help players in the early game not immediately freeze to death in snowy biomes. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
 
+## Enervation
+
+The Enervation enchantment provides some warmth when used to strike enemies. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
+
 ## Being On Fire
 
 Being on fire provides `10` warmth each tick by default. This value is configurable. 
