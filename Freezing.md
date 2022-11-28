@@ -4,7 +4,7 @@ The Freezing mechanic of powder snow has been pretty much completely reworked: f
 
 # Freezing Data
 
-The `TicksFrozen` NBT field of entities is used for this system. However, it is now affected by a new attribute called Max frost (ID is `frostiful:generic.max_frost`). The number of freezing ticks that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as being able to act as a multiplier of the vanilla amount that an entity can have. Entities without this attribute (which is all non-living entities such as boats) still can only have the default maximum of 140 freezing ticks. 
+The `TicksFrozen` NBT field of entities is used for this system. For simplicity, this field will be referred to as "frost" from here on out. Frost is now affected by a new attribute called Max frost (ID is `frostiful:generic.max_frost`). The maximum amount of frost that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as a multiplier of the vanilla amount of frost that an entity can have. Entities without this attribute (which is all non-living entities such as boats) still can only have the default maximum of 140 frost points. 
 
 # Freezing Effects
 
@@ -24,7 +24,7 @@ Where `current_freeze_scale` is a number between 0 and 1 representing how cold t
 
 ### Status Effects
 
-Entities will also get the following status effects at different percentages of their freezing tick scale:
+Entities will also get the following status effects at different percentages of their freeze scale:
 
 * Weakness I at 50%
 * Mining Fatigue I at 75%
@@ -33,31 +33,55 @@ Entities will also get the following status effects at different percentages of 
 
 These status effects are not currently configurable, but they will be in some manner eventually. 
 
+### Damage
+
+When an entity reaches 100% frost, they will take a pulse of damage every 20 ticks (configurable). The amount of damage depends on the type of the entity, but most entities will receive 2 points of damage, and other entities that are more vulnerable to frost (like blazes), will receive 5 points.
+
 ## Visual effects
 
 ### Powder Snow Outline
 
-The Powder Snow Outline (the frosty effect on your screen when you're in powder snow) does not render as soon as you have any freezing ticks. Instead, by default, it will begin rendering at a 50% freezing scale. However, this is configurable.
+The Powder Snow Outline (the frosty effect on your screen when you're in powder snow) does not render as soon as you have any amount of frost. Instead, by default, it will begin rendering at a 50% frost. However, this is configurable.
 
 ### Cold Heart Overlay
 
-Your freezing scale is displayed in a more numerically quantifiable way on top of your health bar as 'cold hearts'. This scales with your max health, up to a maximum of 10 hearts. This can be disabled via config.
+Your freezing scale is displayed in a more numerically quantifiable way on top of your health bar as 'cold hearts'. This scales with your max health, up to a maximum of 10 hearts. This can be disabled by clients via config.
+
+### Freezing Heart Overlay
+
+As in vanilla, when a player reaches their maximum frost, their hearts will turn completely blue.
 
 ### Shaking
 
-When an entity's freezing scale is at or above 50%, they will begin to shake. This is configurable.
+When an entity's freezing scale is at or above 50%, they will begin to shake. This percentage is configurable (in Vanilla, it is 100%).
 
 # Frost Resistance
+
+Frost Resistance is an attribute of living entities that reduces the amount of incoming frost by a percentage. Each point of frost resistance corresponds to a 10% decrease in incoming frost. Entities can have up to `10` points of frost resistance, and no less than `-10` points. Negative values will increase the amount of incoming frost. 
+
+## Frost Resistance Sources
+
+Entities can get Frost Resistance from [Fur Armour](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor) and the [Warmth status effect](https://github.com/TheDeathlyCow/frostiful/wiki/Warmth-Effect).
 
 # Freezing Sources
 
 ## Powder Snow
 
+By default, all non-immune entities in powder snow will receive `30` points of frost each tick.
+
 ## Passive Freezing
+
+Passive freezing is the primary survival mechanic of the mod. It can be disabled by setting the gamerule `frostiful.doPassiveFreezing` to `false`.
+
+ 
 
 ## Frost Tipped Arrows
 
+When an entity is struck by a frost-tipped arrow, they receive 1000 points of frost. This is configurable.
+
 ## Enervation
+
+The Enervation enchantment steals warmth from its victims and gives it to the owner. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
 
 # Heat Sources
 
