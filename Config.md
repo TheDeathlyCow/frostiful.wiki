@@ -8,9 +8,44 @@ This config contains anything that relates to client-side-only features such as 
 
 # Combat config
 
+This config contains anything related to combat.
+
 * Heat drain per level of Enervation: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
+* Enervation heat drain efficiency: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
+* Ice Breaker damage per level: How much damage the [Ice Breaker Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) should do per level when breaking rooted entities.
+* Ice Breaker base damage: The base damage the Ice Breaker should apply when breaking rooted entities.
+* Max frost spell distance: The maximum distance the spell cast by the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) should be able to go before exploding.
+* Frost Wand cool down (ticks): The cooldown time (in ticks) of the Frost Wand spell.
+* Frost Wand root time (ticks): The time the Rooted effect of the Frost Wand should last. 
 
 # Freezing Config
 
+This config contains all of the values associated with freezing.
+
 * Do passive freezing: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
-* 
+* Biome temperature multiplier: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
+* Passive freezing start temp: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
+* Wet freeze rate: The amount of frost per tick that should be applied to wet players when passive freezing is enabled.
+* Cannot freeze-thaw rate: The amount of frost per tick that should be removed from entities that are immune to the cold.
+* On fire thaw rate: The amount of frost per tick that should be removed from entities that are on fire.
+* Warmth per light level: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
+* Minimum block light level for warmth during the day: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
+* Minimum block light level for warmth during the night: The `min_light_level` parameter during the night in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
+* Ticks per freeze damage pulse: The number of ticks between pulses of damage to entities that have 100% frost.
+* Freeze damage amount: The amount of damage that entities with 100% frost take each pulse.
+* Freeze damage extra amount: The amount of damage that entities that belong to the `minecraft:freeze_hurts_extra_types` tag with 100% frost take each pulse.
+* Powder Snow freeze rate: How many points of frost should be applied to entities in powder snow each tick
+* Sun Lichen heat per level: The amount of frost that Sun Lichen removes from entities per level of warmth (The levels are cold=0, cool=1, warm=2, hot=3).
+* Campfire warmth search size: The box side length that campfires search to look for entities to warm.
+* Campfire warmth time: The amount of time in ticks that Warmth granted by campfires should last
+
+# Icicle Config
+
+This config contains values associated with [icicles](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
+
+* Become unstable chance: The chance of an icicle block attempting to become unstable on random tick.
+* Grow chance: The chance of an icicle block attempting to grow on random tick.
+* Grow chance during rain: The chance of an icicle block attempting to grow on random tick when its raining.
+* Grow chance during thunder: The chance of an icicle block attempting to grow on random tick when its thundering.
+* Frost arrow freeze amount: The amount of frost applied to victims of a [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
+* Icicle collision freeze amount: The amount of frost applied to entities that hurt themselves on an icicle.
