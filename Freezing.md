@@ -106,12 +106,12 @@ The Enervation enchantment steals warmth from its victims and gives it to the ow
 Any source of artificial light (aka block light) higher ([configurable](https://github.com/TheDeathlyCow/frostiful/wiki/Config)) provides warmth each tick according to the following formula:
 
 ```
-warmth = warmth_per_light_level* = (light_level - min_light_level**)
+warmth = warmth_per_light_level = (light_level - min_light_level)
 ```
 
-\* This value is configurable: default value is `4`
+`warmth_per_light_level` is configurable: default value is `4`
 
-\*\* This value depends on the time: During the day it is `7`, and at night it is `9`. Both values are also configurable.
+The value of `min_light_level` depends on the time: During the day it is `7`, and at night it is `9`. Both values are also configurable.
 
 ## Sun Lichen
 
