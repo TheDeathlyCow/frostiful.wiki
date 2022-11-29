@@ -18,7 +18,7 @@ Sun Lichen produces a light level of `0` / `2` / `4` / `6` depending on its leve
 
 ## Discharging Heat
 
-Sun Lichen is a source of heat in the wild. It absorbs heat from the Sun during the day and will discharge it into any entity that touches it, burning that entity a bit but also removing some of its [frost](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing). All variants except Cold Sun Lichen can discharge heat. Sun Lichen discharged `100` heat per level (configurable), meaning it is capable of reducing frost in an entity by up to 300 points. Discharging heat also causes the target entity to take 1 point of burn damage. Only entities that can burn will have heat discharged to them.
+Sun Lichen is a source of heat in the wild. It absorbs heat from the Sun during the day and will discharge it into any entity that touches it, burning that entity a bit but also removing some of its [frost](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing). All variants except Cold Sun Lichen can discharge heat. Sun Lichen discharges `100` heat per level (configurable), meaning it is capable of reducing frost in an entity by up to 300 points. Discharging heat also causes the target entity to take 1 point of burn damage. Only entities that can burn will have heat discharged to them.
 
 ### Recharging
 
