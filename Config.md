@@ -1,3 +1,5 @@
+Frostiful is highly configurable. However, not all of the values in the config are properly bounded. Adjust the config at your own risk! 
+
 # Client Config
 
 This config contains anything that relates to client-side-only features such as rendering and the HUD. Changing these on a dedicated server will do nothing.
