@@ -12,6 +12,6 @@ This mod is very highly configurable. Detailed information about what each confi
 
 Known compatibility issues and potential workarounds/fixes will be listed here as they become known.
 
-| Mod Name | Compatibility Fix                                                                                     |
-|----------|-------------------------------------------------------------------------------------------------------|
-| Lithium  | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`. |
+| Mod Name | Problem     | Compatibility Fix                                                                                     |
+|----------|-------------|-------------------------------------------------------------------------------------------------------|
+| Lithium  | Mixin error | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`. |
