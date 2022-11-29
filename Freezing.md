@@ -65,7 +65,7 @@ Frost Resistance is an attribute of living entities that reduces the amount of i
 
 ## Frost Resistance Sources
 
-Entities can get Frost Resistance from [Fur Armour](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor) and the [Warmth status effect](https://github.com/TheDeathlyCow/frostiful/wiki/Warmth-Effect).
+Entities can get Frost Resistance from [Fur Armour](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor) and the [Warmth status effect](https://github.com/TheDeathlyCow/frostiful/wiki/Status-Effects).
 
 
 # Passive Freezing
