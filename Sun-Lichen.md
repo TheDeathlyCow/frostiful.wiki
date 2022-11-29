@@ -14,7 +14,7 @@ Using bone meal on Sun Lichen will grow one block of the same variant, similar t
 
 # Usage
 
-Sun Lichen produces a light level of `0` / `2` / `4` / `6` depending on its level, from cold to hot. Notably, not even Hot Sun Lichen does not produce enough light to provide passive warmth.
+Sun Lichen produces a light level of `0` / `2` / `4` / `6` depending on its level, from cold to hot. Notably, not even Hot Sun Lichen produces enough light to provide passive warmth.
 
 ## Discharging Heat
 
