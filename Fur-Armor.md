@@ -2,7 +2,7 @@ Fur armour is used to decrease the impact of [Freezing](https://github.com/TheDe
 
 # Obtaining
 
-Fur Armour is crafted the same way all armours are using Fur Tufts. Fur tufts are dropped by wild Wolves and Polar Bears when they play fight. Cubs and puppies play fight much more often than their adult counterparts. 
+Fur Armour is crafted the same way all armours are using **Fur Tufts**. Fur tufts are dropped by wild Wolves and Polar Bears when they play fight. Cubs and puppies play fight much more often than their adult counterparts. 
 
 Fur Armour can be upgraded in the Smithing Table with Chainmail Armour to get Fur Padded Chainmail Armour.
 
