@@ -10,6 +10,8 @@ Each Sun Lichen variant must be mined with shears in order to obtain it in item 
 
 Using bone meal on Sun Lichen will grow one block of the same variant, similar to Glow Lichen.
 
+![Sun lichen covered rock in a snowy tundra](https://cdn.discordapp.com/attachments/297157792723238913/1047006649824583760/2022-11-28_18.28.47.png)
+
 # Usage
 
 Sun Lichen produces a light level of `0` / `2` / `4` / `6` depending on its level, from cold to hot. Notably, Hot Sun Lichen does not produce enough light to provide warmth. 
