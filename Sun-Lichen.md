@@ -22,4 +22,4 @@ Sun Lichen is a source of heat in the wild. It absorbs heat from the Sun during 
 
 ### Recharging
 
-After discharging, each variant of Sun Lichen will transform into Cold Sun Lichen and will need to recharge. In order to recharge, it must be placed in sunlight (not block light). It will then absorb this heat at a rate proportional to the amount of light present. If it is placed in an area with no sunlight (for example, a cave), it will slowly discharge its heat. 
+After discharging, each variant of Sun Lichen will transform into Cold Sun Lichen and will need to recharge. In order to recharge, it must be placed in sunlight (not block light). It will then absorb this heat at a rate proportional to the amount of sunlight present. If it is placed in an area with no sunlight (for example, a cave), it will slowly discharge its heat. 
