@@ -1,0 +1,20 @@
+Fur armour is used to decrease the impact of [Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing).
+
+# Obtaining
+
+Fur Armour is crafted the same way all armours are using Fur Tufts. Fur tufts are dropped by wild Wolves and Polar Bears when they play fight. Cubs and puppies play fight much more often than their adult counterparts. 
+
+Fur Armour can be upgraded in the Smithing Table with Chainmail Armour to get Fur Padded Chainmail Armour.
+
+# Usage
+
+Both Fur Armour and Padded Fur Armour provide the same amount of Frost Resistance. The base Fur Armour however provides only the same armour and durability as Leather Armour. The Fur Padded Chainmail Armour provides the same durability and armour as Chainmail armour and is therefore a straight upgrade.
+
+| Item                                          | Frost Resistance Amount | Frost Reduction Amount |
+|-----------------------------------------------|-------------------------|------------------------|
+| Fur Boots and Fur Padded Chainmail Boots      | 0.5                     | 5%                     |
+| Fur Pants and Fur Padded Chainmail Leggings   | 1.0                     | 10%                    |
+| Fur Tunic and Fur Padded Chainmail Chestplate | 2.0                     | 20%                    | 
+| Fur Hood and Fur Padded Chainmail Helmet      | 1.5                     | 15%                    |
+
+Tip: The 'core body' pieces (head and chest) provide more frost resistance per piece of fur tuft compared to the 'extremity' pieces (legs and feet). And so they should be crafted first.
