@@ -12,6 +12,6 @@ This mod is very highly configurable. Detailed information about what each confi
 
 Known compatibility issues and potential workarounds/fixes will be listed here as they become known. If you find a compatibility issue, feel free to raise an [issue](https://github.com/TheDeathlyCow/frostiful/issues) or tell me about it on my [Discord](https://discord.gg/aqASuWebRU) and I will add it here.
 
-| Mod Name | Problem     | Versions | Fix                                                                                                   |
+| Mod Name | Problem     | Versions | Fix or Workaround                                                                                     |
 |----------|-------------|----------|-------------------------------------------------------------------------------------------------------|
 | Lithium  | Mixin error | All      | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`. |
