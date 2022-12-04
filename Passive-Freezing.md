@@ -1,7 +1,6 @@
-
-# Passive Freezing
-
 Passive freezing is the primary survival mechanic of the mod. It can be disabled by setting the gamerule `frostiful.doPassiveFreezing` to `false`, or by disabling it in the config. Passive freezing only applies to "natural" dimensions like the Overworld, and not the Nether or The End. 
+
+# Biome Temperature
 
 The first thing to understand about passive freezing is biome temperature. Each biome has a temperature that is utilized by this mod to automatically determine how cold a biome is. The temperature of all vanilla biomes lies somewhere on a scale between -2 and +2. The amount of passive frost given in a biome is linearly related to the biome's temperature. In fact, some biomes can even provide passive warmth! 
 
@@ -16,6 +15,22 @@ If you want to know the per-tick freeze rate of a given biome, you can use the c
 
 Passive freezing is also affected by frost resistance, so even a small amount of frost resistance can completely negate passive freezing in some biomes.
 
-### Wetness
+# Wetness
 
-Also affected by the passive freezing game rule, when players are wet in cold biomes, they will receive `2` points of frost per tick. This is, of course, configurable. Wetness is defined as either touching water, being rained on, or being inside a bubble column. 
+Getting wet increases the amount of frost gained from passive freezing. Players have a new piece of data with the path `Frostiful.WetTicks` that tracks how wet they are. It has a minimum value of 0 and a maximum value of 600. However, it is mainly used as a 0-1 percentage scale. When out in the rain, this increases by `1` per tick. When touching, but not submerged in, water this increases by `5` per tick. When submerged in water, it will max out immediately. 
+
+Players who are not exposed to water will have their wetness value decreased by `1` per tick. Being near light sources also speeds this up somewhat.
+
+The formula for drying is as follows:
+```
+drying = -(1 + block_light_level // 4)
+```
+
+When passive freezing for a given biome is greater than 0, it is modified based on the player's wetness scale according to the following formula:
+
+```
+passive_freezing := ceil(passive_freezing * (1 + (multiplier * player_wetness_scale)))
+```
+Where `multiplier` is a configurable multiplier that defaults to `2.1`. 
+
+This only has an effect when the player does *not* have either the conduit power or water-breathing status effects.
