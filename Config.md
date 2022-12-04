@@ -7,6 +7,7 @@ This config contains anything that relates to client-side-only features such as 
 * Frost overlay start percent (0-1): Double between 0 and 1 that determines at what freeze scale the frost overlay should start rendering at
 * Do cold heart overlay: Whether to render the cold heart overlay or not
 * Shaking start percent (0-1): Double between 0 and 1 that determines at what freeze scale entities should begin shaking
+* Render water drip particles when wet: Whether to render water dripping particles on wet players
 
 # Combat config
 
@@ -27,9 +28,14 @@ This config contains all of the values associated with freezing.
 * Do passive freezing: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
 * Biome temperature multiplier: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
 * Passive freezing start temp: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
-* Wet freeze rate: The amount of frost per tick that should be applied to wet players when passive freezing is enabled.
+* Passive freezing wetness scale multiplier: The `multiplier` variable in the [passive freezing calculation for wetness](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing#wetness).
+* Rain wetness increase per tick: How many points to increase wetness by each tick when in the rain.
+* Touching water wetness increase per tick: How many points to increase wetness by each tick when touching, but not submerged in, water. 
+* Dry rate: How many points of wetness to remove each tick when not touching water in any way.
+* On fire dry rate: How many points of wetness to remove each tick when on fire.
 * Cannot freeze-thaw rate: The amount of frost per tick that should be removed from entities that are immune to the cold.
 * On fire thaw rate: The amount of frost per tick that should be removed from entities that are on fire.
+* Conduit Power warmth per tick: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
 * Warmth per light level: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
 * Minimum block light level for warmth during the day: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
 * Minimum block light level for warmth during the night: The `min_light_level` parameter during the night in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
