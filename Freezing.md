@@ -111,7 +111,11 @@ The Enervation enchantment provides some warmth when used to strike enemies. See
 
 ## Being On Fire
 
-Being on fire provides `10` warmth each tick by default. This value is configurable. 
+Being on fire provides `50` warmth each tick by default. This value is configurable. 
+
+## Conduit Power
+
+When the player has the status effect Conduit Power, they will gain `5` warmth per tick.
 
 ## Unable to freeze
 
