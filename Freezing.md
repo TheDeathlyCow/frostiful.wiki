@@ -115,7 +115,7 @@ Being on fire provides `50` warmth each tick by default. This value is configura
 
 ## Conduit Power
 
-When the player has the status effect Conduit Power, they will gain `12` warmth per tick.
+When the player is submerged in water and has the status effect Conduit Power, they will gain `12` warmth per tick.
 
 ## Unable to freeze
 
