@@ -69,7 +69,9 @@ Entities can get Frost Resistance from [Fur Armour](https://github.com/TheDeathl
 
 # Passive Freezing
 
-See the [Passive Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing).
+Passive freezing is frost gained (or lost) from the environment. Being in cold biomes increases your frost, being in hot biomes decreases it.
+
+For more information, see the [Passive Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing).
 
 # Freezing Sources
 
