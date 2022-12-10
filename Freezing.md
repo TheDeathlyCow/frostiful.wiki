@@ -8,7 +8,7 @@ The `TicksFrozen` NBT field of entities is used for this system. For simplicity,
 
 # Freezing Effects
 
-As entities get colder, different effects will begin to appear on them.
+As entities get colder, different effects will begin to appear on them. Detailed information about these effects, including how to configure them, can be found on the [temperature effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects).
 
 ## Game effects
 
@@ -30,8 +30,6 @@ Entities will also get the following status effects at different percentages of 
 * Mining Fatigue I at 75%
 * Weakness II at 100%
 * Mining Fatigue II at 100%
-
-These status effects are not currently configurable, but they will be in some manner eventually. 
 
 ### Damage
 
