@@ -1,5 +1,18 @@
 Frostiful is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
+# Datapack Integration
+
+Some things in this mod can be configured through datapacks.
+
+## Tags
+
+* The Entity Type tag `frostiful:freeze_immune` indicates which mobs are completely immune to freezing. It includes entities like bosses and mobs that are immune to freezing in vanilla. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/freeze_immune.json)
+* Items that are considered 'fur' for the purposes of crafting fur armour is determined by the item tag `frostiful:fur`. The default tag is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/fur.json)
+
+## Temperature Effects
+
+Temperature effects are data-driven as of 0.2.2. You can find information about their pack format on the [Temperature Effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects)
+
 # Client Config
 
 This config contains anything that relates to client-side-only features such as rendering and the HUD. Changing these on a dedicated server will do nothing.
