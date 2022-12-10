@@ -46,6 +46,7 @@ This config contains all of the values associated with freezing.
 * Touching water wetness increase per tick: How many points to increase wetness by each tick when touching, but not submerged in, water. 
 * Dry rate: How many points of wetness to remove each tick when not touching water in any way.
 * On fire dry rate: How many points of wetness to remove each tick when on fire.
+* Soak percent from splash water bottle (0-1): A 0-1 percentage of how wet splash water bottles should make a player.
 * Cannot freeze-thaw rate: The amount of frost per tick that should be removed from entities that are immune to the cold.
 * On fire thaw rate: The amount of frost per tick that should be removed from entities that are on fire.
 * Conduit Power warmth per tick: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
