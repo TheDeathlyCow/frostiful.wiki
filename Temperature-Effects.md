@@ -29,7 +29,7 @@ Temperature effects are specified by datapacks in the directory `[namespace]/fro
 They have the following format:
 
 * `type`: Resource Location. Either `frostiful:status_effect` or `frostiful:scaling_attribute_modifier`. 
-* `entity`: A [predicate](https://minecraft.fandom.com/wiki/Predicate) that is used to check if the effect should be applied. The only context given for the predicate is the `this` entity and the origin.
+* `entity`: A [predicate](https://minecraft.fandom.com/wiki/Predicate) (optional). This predicate is used to check if the effect should be applied. The only context given for the predicate is the `this` entity and the origin. Defaults to NULL, which is treated as always true.
 * `config`: A compound. Format depends on the value of `type`:
     - If `type` is `frostiful:status_effect`, the effect will apply a [status effect](https://minecraft.fandom.com/wiki/Effect) to the affected entity at a particular freezing threshold. Its format is as follows:
         - `progress_threshold`: Float. The minimum frost scale threshold that the effect should begin to be applied at.
