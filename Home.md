@@ -8,6 +8,14 @@
 
 This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
 
+# Commands
+
+This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
+
+* [`/frost`](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Command)
+* [`/frostiful`](https://github.com/TheDeathlyCow/frostiful/wiki/Frostiful-Command)
+* [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
+
 # Compatibility
 
 Known compatibility issues and potential workarounds/fixes will be listed here as they become known. If you find a compatibility issue, feel free to raise an [issue](https://github.com/TheDeathlyCow/frostiful/issues) or tell me about it on my [Discord](https://discord.gg/aqASuWebRU) and I will add it here.
