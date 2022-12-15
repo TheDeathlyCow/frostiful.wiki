@@ -3,7 +3,7 @@ This command deals with an entity's current [frost](https://github.com/TheDeathl
 # Syntax
 
 ```
-frost <get | set | add | remove> <...>
+frost (get | set | add | remove) <...>
 ```
 
 ## Get
