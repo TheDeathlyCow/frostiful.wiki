@@ -13,6 +13,10 @@ Some things in this mod can be configured through datapacks.
 
 Temperature effects are data-driven as of 0.2.2. You can find information about their pack format on the [Temperature Effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects)
 
+## Item Attribute modifiers
+
+Datapacks can specify the base attribute modifiers for any item. This might be useful for adding Frost Resistance to armours from other mods. You can find information about them on the [Item Attribute Modifiers page](https://github.com/TheDeathlyCow/frostiful/wiki/Item-Attribute-Modifiers).
+
 # Client Config
 
 This config contains anything that relates to client-side-only features such as rendering and the HUD. Changing these on a dedicated server will do nothing.
