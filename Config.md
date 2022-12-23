@@ -8,6 +8,7 @@ Some things in this mod can be configured through datapacks.
 
 * The Entity Type tag `frostiful:freeze_immune` indicates which mobs are completely immune to freezing. It includes entities like bosses and mobs that are immune to freezing in vanilla. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/freeze_immune.json)
 * Items that are considered 'fur' for the purposes of crafting fur armour is determined by the item tag `frostiful:fur`. The default tag is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/fur.json)
+* When equipped in the feet slot of entities, items with the tag `frostiful:powder_snow_walkable` can be used to not sink in Powder Snow. The default tag includes leather and fur-type boots, and is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/powder_snow_walkable.json)
 
 ## Temperature Effects
 
