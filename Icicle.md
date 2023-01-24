@@ -2,7 +2,7 @@ The icicle is a dangerous frozen block that grows in cold biomes when it snows.
 
 # Obtaining
 
-Icicles will drop themselves when mined with a pickaxe.
+Icicles will drop themselves when mined with a silk touch pickaxe.
 
 ## Weather
 
@@ -10,7 +10,7 @@ When it snows, icicles will begin to randomly appear underneath overhangs, cave 
 
 ## Growth
 
-Icicles will grow by themselves over time. However, they grow much faster during snow and thunder storms.  
+Icicles will grow by themselves over time. However, they grow much faster during rain/snow and thunder storms.  
 
 # Usage
 
