@@ -6,9 +6,21 @@ Some things in this mod can be configured through datapacks.
 
 ## Tags
 
+### Entity Types
 * The Entity Type tag `frostiful:freeze_immune` indicates which mobs are completely immune to freezing. It includes entities like bosses and mobs that are immune to freezing in vanilla. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/freeze_immune.json)
+* The Entity Type tag `frostiful:benefits_from_cold` indicates which mobs benefit from freezing, like the Frostologer. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/benefits_from_cold.json)
+* The Entity Type tag `frostiful:heavy_entity_types` indicates which mobs can pack snow when walking on it. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/heavy_entity_types.json)
+* The Entity Type tag `frostiful:root_immune` indicates which mobs are immune to the root effect of the Frost Wand. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/root_immune.json)
+
+
+### Items
 * Items that are considered 'fur' for the purposes of crafting fur armour is determined by the item tag `frostiful:fur`. The default tag is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/fur.json)
 * When equipped in the feet slot of entities, items with the tag `frostiful:powder_snow_walkable` can be used to not sink in Powder Snow. The default tag includes leather and fur-type boots, and is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/powder_snow_walkable.json)
+* Items that are considered icicles for the purpose of crafting are defined as having the tag `#c:icicles`. 
+
+### Blocks
+
+* The blocks that icicles cannot fall when attached to is defined as blocks with the tag `#frostiful:icicle_growable`. 
 
 ## Temperature Effects
 
