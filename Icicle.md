@@ -4,6 +4,10 @@ The icicle is a dangerous frozen block that grows in cold biomes when it snows.
 
 Icicles will drop themselves when mined with a silk touch pickaxe.
 
+Icicles drop from [Chillagers](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology#Chillager)
+
+Icicles can be found in some chests in the [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology#Frostologers-Castle)
+
 ## Weather
 
 When it snows, icicles will begin to randomly appear underneath overhangs, cave entrances, and other places with full-face block support near the surface of the world.
