@@ -1,4 +1,4 @@
-The Frostologer is an Illager miniboss, and leader of the Frostologer Clan of Illagers. They reside in a large castle in the Snowy Plains with their gang of [Chillagers](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager). The Frostologer is the only source of the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) and [Cloak of Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
+The Frostologer is an Illager miniboss, and leader of the Frostologer Clan of Illagers. They reside in a large castle in the Snowy Plains with their gang of [Chillagers](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager). The Frostologer is the only source of the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) and [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
 
 # Spawning
 
