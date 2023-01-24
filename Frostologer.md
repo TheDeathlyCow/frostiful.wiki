@@ -17,9 +17,9 @@ If killed with a Frost Wand, the Frostologer will additionally drop a Cloak of F
 
 # Behavior 
 
-The Frostologer will passively freeze up to 50% of their maximum frost.
-
 The Frostologer will attack Iron Golems, Villagers, and Players. If near a Player or Iron Golem, the Frostologer will flee to avoid being attacked.
+
+The Frostologer will passively freeze up to 50% of their maximum frost and leaves a trail of snow wherever they walk.
 
 ## Attacking
 
