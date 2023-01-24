@@ -18,7 +18,11 @@ This mod is very highly configurable. Detailed information about what each confi
 
 # Items
 
-* [Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
+* [Fur & Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
+* [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand)
+* [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
+* [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Tipped-Arrow)
+* [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
 
 # Commands
 
