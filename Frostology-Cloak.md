@@ -8,7 +8,7 @@ The Cloak of Frostology is dropped by the [Frostologer](https://github.com/TheDe
 
 When equipped in the Chest slot, it gives the player -3 frost resistance and reverses many of the effects of Freezing. The player will gain benefit from freezing rather than being punished by it. 
 
-It replaces normal freezing effects with the following when worn:
+It replaces normal freezing effects with the following effects when worn:
 
 * Melt damage at 1% freezing or less
 * Scaling increased movement speed
@@ -18,3 +18,5 @@ It replaces normal freezing effects with the following when worn:
 * Weakness I when at 33% freezing or less
 * Mining Fatigue I when at 25% freezing or less
 * Mining Fatigue II when at 1% freezing or less
+
+Note: With [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) installed, the Cloak of Frostology can be equipped in the 'Cape' slot to be purely cosmetic. 
