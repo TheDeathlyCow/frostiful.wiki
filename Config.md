@@ -30,26 +30,45 @@ Temperature effects are data-driven as of 0.2.2. You can find information about 
 
 Datapacks can specify the base attribute modifiers for any item. This might be useful for adding Frost Resistance to armours from other mods. You can find information about them on the [Item Attribute Modifiers page](https://github.com/TheDeathlyCow/frostiful/wiki/Item-Attribute-Modifiers).
 
+# Base Config Files
+
+This documents the various global config options found in `[minecraft]/config/frostiful.json`.
+
+# [IMPORTANT] Update Config
+
+The update config controls the automatic updating of config values. 
+
+* Enable config auto updates [`enableConfigUpdates`]: Enables/disables automatic config updates. **If you are tinkering with the config, this should probably be turned off**. 
+* `currentConfigVersion`: The current config version. Does not show in the GUI and should be left alone. 
+
 # Client Config
 
-This config contains anything that relates to client-side-only features such as rendering and the HUD. Changing these on a dedicated server will do nothing.
+These are a set of client-side settings that contain options for things like accessibility, rendering, and the HUD. Changing these on a dedicated server will do nothing.
 
-* Frost overlay start percent (0-1): Double between 0 and 1 that determines at what freeze scale the frost overlay should start rendering at
-* Do cold heart overlay: Whether to render the cold heart overlay or not
-* Shaking start percent (0-1): Double between 0 and 1 that determines at what freeze scale entities should begin shaking
-* Render water drip particles when wet: Whether to render water dripping particles on wet players
+* Frost overlay start percent (0-1) [`frostOverlayStart`]: Double between 0 and 1 that determines at what freeze scale the snowy/frost overlay should start rendering at
+* Do cold heart overlay [`doColdHeartOverlay`]: Whether to render the cold heart overlay or not
+* Shaking start percent (0-1) [`shakingStartPercent`]: Double between 0 and 1 that determines at what freeze scale entities should begin shaking
+* Render water drip particles when wet [`renderDripParticles`]: Whether to render water dripping particles on wet players
 
 # Combat config
 
 This config contains anything related to combat.
 
-* Heat drain per level of Enervation: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
-* Enervation heat drain efficiency: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
-* Ice Breaker damage per level: How much damage the [Ice Breaker Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) should do per level when breaking rooted entities.
-* Ice Breaker base damage: The base damage the Ice Breaker should apply when breaking rooted entities.
-* Max frost spell distance: The maximum distance the spell cast by the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) should be able to go before exploding.
-* Frost Wand cool down (ticks): The cooldown time (in ticks) of the Frost Wand spell.
-* Frost Wand root time (ticks): The time the Rooted effect of the Frost Wand should last. 
+* Do chillager patrols [`doChillagerPatrols`]: Whether or not Chillagers should replace Pillagers in patrols in snowy biomes
+* Heat drain per level of Enervation [`heatDrainPerLevel`]: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
+* Enervation heat drain efficiency [`heatDrainEfficiency`]: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
+* Ice Breaker damage per level [`iceBreakerDamagePerLevel`]: How much damage the [Ice Breaker Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) should do per level when breaking rooted entities.
+* Ice Breaker base damage [`iceBreakerBaseDamage`]: The base damage the Ice Breaker should apply when breaking rooted entities.
+* Max frost spell distance [`maxFrostSpellDistance`]: The maximum distance the spell cast by the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) should be able to go before exploding.
+* Frost Wand cool down (ticks) [`frostWandCooldown`]: The cooldown time (in ticks) of the Frost Wand spell.
+* Frost Wand root time (ticks) [`frostWandRootTime`]: The time the Rooted effect of the Frost Wand should last. 
+* Frostologer heat drain per tick [`frostologerHeatDrainPerTick`]: How much heat the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) should drain per tick when using its freezing attack.
+* Packed snowball freeze amount [`packedSnowballFreezeAmount`]: The amount of Frost that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity.
+* Packed snowball damage [`packedSnowballDamage`]: The amount of Damage that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity.
+* Packed snowball vulnerable types damage [`packedSnowballVulnerableTypesDamage`]: The amount of Damage that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity type that belongs to the tag `#minecraft:freeze_hurts_entity_types`.
+* Polar bear shearing damage [`polarBearShearingDamage`]: The amount of Damage that shearing Polar Bears does to them.
+* Frostologer passive freezing per tick [`frostologerPassiveFreezingPerTick`]: The amount of passive freezing that the Frostologer should have per tick.
+* Frostologer max passive freezing percent (0-1) [`frostologerMaxPassiveFreezing`]: The highest scale at which passive freezing should apply to the Frostologer. 
 
 # Freezing Config
 
