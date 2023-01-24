@@ -20,7 +20,12 @@ Some things in this mod can be configured through datapacks.
 
 ### Blocks
 
-* The blocks that icicles cannot fall when attached to is defined as blocks with the tag `#frostiful:icicle_growable`. 
+* The blocks that icicles cannot fall when attached to are defined as blocks with the tag `#frostiful:icicle_growable`. 
+
+### Biomes
+
+* The biomes in which Sun Lichen covered rocks generate are `#frostiful:has_feature/sun_lichen_covered_rock`. 
+* The biomes in which the Frostologer's Castle generate are `#frostiful:has_structure/frostologer_castle`. 
 
 ## Temperature Effects
 
