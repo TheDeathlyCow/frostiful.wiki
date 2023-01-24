@@ -12,6 +12,8 @@ The 'explosion' created by the spell is not a standard explosion, however. Any e
 
 When the Root is broken by another entity in combat, it gives the user Speed for a short duration. If broken using the Frost Wand, the Frost Wand's cooldown is reset.
 
+The Frostologer, Vex, and other Freeze Immune entity types are immune to this root effect.
+
 # Appearance
 
 The Frost Wand appears as a 2D sprite when in the GUI, when dropped as an item, and in item frames. When held by players (and entities), it appears with a 3D model. This is similar to Tridents and Spyglasses.  
