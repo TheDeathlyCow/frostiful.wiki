@@ -8,6 +8,12 @@
 
 This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
 
+# Blocks
+
+
+
+# Items
+
 # Commands
 
 This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
