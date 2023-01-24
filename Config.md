@@ -102,9 +102,17 @@ This config contains all of the values associated with freezing.
 
 This config contains values associated with [icicles](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
 
-* Become unstable chance: The chance of an icicle block attempting to become unstable on random tick.
-* Grow chance: The chance of an icicle block attempting to grow on random tick.
-* Grow chance during rain: The chance of an icicle block attempting to grow on random tick when its raining.
-* Grow chance during thunder: The chance of an icicle block attempting to grow on random tick when its thundering.
-* Frost arrow freeze amount: The amount of frost applied to victims of a [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
-* Icicle collision freeze amount: The amount of frost applied to entities that hurt themselves on an icicle.
+* Icicles form in weather [`iciclesFormInWeather`]: Whether Icicles should form during weather events.
+* Become unstable chance [`becomeUnstableChance`]: The chance of an icicle block attempting to become unstable on random tick.
+* Grow chance [`growChance`]: The chance of an icicle block attempting to grow on random tick.
+* Grow chance during rain [`growChanceDuringRain`]: The chance of an icicle block attempting to grow on random tick when its raining.
+* Grow chance during thunder [`growChanceDuringThunder`]: The chance of an icicle block attempting to grow on random tick when its thundering.
+* Frost arrow freeze amount [`frostArrowFreezeAmount`]: The amount of frost applied to victims of a [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
+* Thrown icicle freeze amount [`thrownIcicleFreezeAmount`]: The amount of frost to apply to victims when they have an icicle thrown at them.
+* Icicle collision freeze amount [`icicleCollisionFreezeAmount`]: The amount of frost applied to entities that hurt themselves on an icicle.
+* Maximum light level to form (exclusive) [`maxLightLevelToForm`]: The maximum light level that icicles can form at, exclusive upper bound.
+* Thrown icicle damage [`thrownIcicleDamage`]: The amount of damage to apply to victims when they have an icicle thrown at them.
+* Thrown icicle hurts extra damage [`thrownIcicleExtraDamage`]: The amount of damage to apply to entities belonging to the tag `#minecraft:freeze_hurts_extra_types`. Note: this is not additive with `thrownIcicleDamage`! 
+* Thrown icicle cooldown [`thrownIcicleCooldown`]: The cooldown in ticks between icicle throws.
+
+
