@@ -39,7 +39,17 @@ The Frostologer can also summon 7-12 thrown icicles to damage rooted targets.
 
 When in a heated block, or when in combat, the Frostologer will attempt to destroy nearby heat (light) sources. Before the spell is cast, the Frostologer channels a blizzard, freezing all nearby entities by a massive amount. When the channel is complete, all light sources within 15 blocks are destroyed; turning into either Ice, Obsidian, [Frozen Torches](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch), or Air.
 
+## Freezing Effects
 
+The Frostologer is not immune to freezing, rather they benefit from being cold. The Frostologer has the following freezing effects in place of standard freezing effects:
+
+* Scaling increased movement speed
+* Fire Resistance at 40% frost or more
+* Regeneration I at 95% frost or more
+* Resistance V at 95% frost or more
+* Scaling increased attack damage
+* Strength I at 50% frost or more
+* Strength II at 95% frost or more
 
 
 
