@@ -10,9 +10,15 @@ This mod is very highly configurable. Detailed information about what each confi
 
 # Blocks
 
-
+* [Icicle](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle)
+* [Sun Lichen](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen)
+* [Frozen Torch](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch)
+* [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow)
+* [Cut Ice](https://github.com/TheDeathlyCow/frostiful/wiki/Cut-Ice)
 
 # Items
+
+* [Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
 
 # Commands
 
