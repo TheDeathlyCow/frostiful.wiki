@@ -4,7 +4,7 @@ The Freezing mechanic of powder snow has been pretty much completely reworked: f
 
 # Freezing Data
 
-The `TicksFrozen` NBT field of entities is used for this system. For simplicity, this field will be referred to as "frost" from here on out. Frost is now affected by a new attribute called Max frost (ID is `frostiful:generic.max_frost`). The maximum amount of frost that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as a multiplier of the vanilla amount of frost that an entity can have. Entities without this attribute (which is all non-living entities such as boats) still can only have the default maximum of 140 frost points. 
+The `TicksFrozen` NBT field of entities is used for this system. For simplicity, this field will be referred to as "frost" from here on out. Frost is now affected by a new attribute called Max frost (ID is `frostiful:generic.max_frost`). The maximum amount of frost that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as a multiplier of the vanilla amount of frost that an entity can have. Entities without this attribute (which are all non-living entities) still can only have the default maximum of 140 frost points. 
 
 # Freezing Effects
 
@@ -73,17 +73,25 @@ For more information, see the [Passive Freezing page](https://github.com/TheDeat
 
 # Freezing Sources
 
+## The Frostologer
+
+The [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) fight involves a lot of freezing; see that page for more details. 
+
 ## Powder Snow
 
-By default, all non-immune entities in powder snow will receive `30` points of frost each tick.
+By default, all non-immune entities in powder snow will receive a configurable amount of frost each tick.
 
 ## Frost Tipped Arrows
 
-When an entity is struck by a frost-tipped arrow, they receive 1000 points of frost. This is configurable.
+When an entity is struck by a frost-tipped arrow, they receive a configurable amount of frost. These arrows are carried by Strays and Chillagers. 
 
-## Enervation
+## Enervation and Curse of Frozen Touch
 
-The Enervation enchantment steals warmth from its victims and gives it to the owner. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
+The Enervation Curse of Frozen Touch enchantments transfer warmth between their user and victim. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
+
+## Icicles
+
+When falling on icicles or when an icicle is thrown at an entity, they will receive a configurable amount of frost.
 
 # Heat Sources
 
@@ -95,21 +103,19 @@ Any source of artificial light (aka block light) higher ([configurable](https://
 warmth = warmth_per_light_level = (light_level - min_light_level)
 ```
 
-`warmth_per_light_level` is configurable: default value is `4`
-
-The value of `min_light_level` depends on the time: During the day it is `7`, and at night it is `9`. Both values are also configurable.
+`warmth_per_light_level` is configurable
 
 ## Sun Lichen
 
 Sun lichen provides some warmth when stepped on to help players in the early game not immediately freeze to death in snowy biomes. See the [Sun Lichen page](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen) for more details.
 
-## Enervation (again!)
+## Enervation and Curse of Frozen Touch (again!)
 
-The Enervation enchantment provides some warmth when used to strike enemies. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
+The Enervation and and Curse of Frozen Touch enchantments transfer warmth between their user and victim. See the [Enchantments page](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) for more details.
 
 ## Being On Fire
 
-Being on fire provides `50` warmth each tick by default. This value is configurable. 
+Being on fire provides some warmth each tick by default. This value is configurable. 
 
 ## Conduit Power
 
