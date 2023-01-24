@@ -15,6 +15,12 @@ If you want to know the per-tick freeze rate of a given biome, you can use the c
 
 Passive freezing is also affected by frost resistance, so even a small amount of frost resistance can completely negate passive freezing in some biomes.
 
+## Temperature Changes
+
+The temperature of a biome changes at night. By default it will decrease by 0.25, which with default config leads to a passive freezing increase of 1 per tick. This means that some of the cooler biomes that don't have any freezing during the day can start freezing at night. 
+
+Dry biomes (biomes where it does not rain, such as deserts and savannas) have a much more dramatic temperature decrease at night. These biomes are normally quite hot during the day, providing significant passive warmth. But at night they will instead begin freezing as the lack of moisture in the air makes it hard for the biome to hold warmth. This effect can be disabled.
+
 # Wetness
 
 Getting wet increases the amount of frost gained from passive freezing. Players have a new piece of data with the path `Frostiful.WetTicks` that tracks how wet they are. It has a minimum value of 0 and a maximum value of 600. However, it is mainly used as a 0-1 percentage scale. When out in the rain, this increases by `1` per tick. When touching, but not submerged in, water this increases by `5` per tick. When submerged in water, it will max out immediately. 
