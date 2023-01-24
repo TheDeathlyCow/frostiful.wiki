@@ -74,28 +74,29 @@ This config contains anything related to combat.
 
 This config contains all of the values associated with freezing.
 
-* Do passive freezing: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
-* Biome temperature multiplier: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
-* Passive freezing start temp: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
-* Passive freezing wetness scale multiplier: The `multiplier` variable in the [passive freezing calculation for wetness](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing#wetness).
-* Rain wetness increase per tick: How many points to increase wetness by each tick when in the rain.
-* Touching water wetness increase per tick: How many points to increase wetness by each tick when touching, but not submerged in, water. 
-* Dry rate: How many points of wetness to remove each tick when not touching water in any way.
-* On fire dry rate: How many points of wetness to remove each tick when on fire.
-* Soak percent from splash water bottle (0-1): A 0-1 percentage of how wet splash water bottles should make a player.
-* Cannot freeze-thaw rate: The amount of frost per tick that should be removed from entities that are immune to the cold.
-* On fire thaw rate: The amount of frost per tick that should be removed from entities that are on fire.
-* Conduit Power warmth per tick: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
-* Warmth per light level: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
-* Minimum block light level for warmth during the day: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
-* Minimum block light level for warmth during the night: The `min_light_level` parameter during the night in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
-* Ticks per freeze damage pulse: The number of ticks between pulses of damage to entities that have 100% frost.
-* Freeze damage amount: The amount of damage that entities with 100% frost take each pulse.
-* Freeze damage extra amount: The amount of damage that entities that belong to the `minecraft:freeze_hurts_extra_types` tag with 100% frost take each pulse.
-* Powder Snow freeze rate: How many points of frost should be applied to entities in powder snow each tick
-* Sun Lichen heat per level: The amount of frost that Sun Lichen removes from entities per level of warmth (The levels are cold=0, cool=1, warm=2, hot=3).
-* Campfire warmth search size: The box side length that campfires search to look for entities to warm.
-* Campfire warmth time: The amount of time in ticks that Warmth granted by campfires should last
+* Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
+* Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
+* Biome temperature multiplier [`biomeTemperatureMultiplier`]: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
+* Passive freezing start temp [`passiveFreezingStartTemp`]: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
+* Night time temperature decrease [`nightTimeTemperatureDecrease`]: The global temperature decrease applied to all biomes at n
+* Passive freezing wetness scale multiplier [`passiveFreezingWetnessScaleMultiplier`]: The `multiplier` variable in the [passive freezing calculation for wetness](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing#wetness).
+* Rain wetness increase per tick [`rainWetnessIncrease`]: How many points to increase wetness by each tick when in the rain.
+* Touching water wetness increase per tick [`touchingWaterWetnessIncrease`]: How many points to increase wetness by each tick when touching, but not submerged in, water. 
+* Dry rate [`dryRate`]: How many points of wetness to remove each tick when not touching water in any way.
+* On fire dry rate [`onFireDryDate`]: How many points of wetness to remove each tick when on fire.
+* Soak percent from splash water bottle (0-1) [`soakPercentFromWaterPotion`]: A 0-1 percentage of how wet splash water bottles should make a player.
+* Cannot freeze-thaw rate [`cannotFreezeThawRate`]: The amount of frost per tick that should be removed from entities that are immune to the cold.
+* On fire thaw rate [`onFireThawRate`]: The amount of frost per tick that should be removed from entities that are on fire.
+* Conduit Power warmth per tick [`conduitPowerWarmthPerTick`]: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
+* Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
+* Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
+* Powder Snow freeze rate [`powderSnowFreezeRate`]: How many points of frost should be applied to entities in powder snow each tick
+* Sun Lichen heat per level [`sunLichenHeatPerLevel`]: The amount of frost that Sun Lichen removes from entities per level of warmth (The levels are cold=0, cool=1, warm=2, hot=3).
+* Campfire warmth search size [`campfireWarmthSearchRadius`]: The box side length that campfires search to look for entities to warm.
+* Campfire warmth time [`campfireWarmthTime`]: The amount of time in ticks that Warmth granted by campfires should last
+* Ultrawarm dimension thaw rate [`ultrawarmThawRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
+* Dry biome night temperature [`dryBiomeNightTemperature`]: The temperature at night in dry biomes (biomes where it does not rain). 
+* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Global toggle to disable dry biome freezing at night.
 
 # Icicle Config
 
