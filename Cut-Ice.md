@@ -1,0 +1,13 @@
+Cut Packed Ice and Cut Blue Ice are blocks that are basically identical to their respective base block, except that they are 'cut' up into smaller pieces such as stairs, slabs, and walls.
+
+# Obtaining
+
+Cut Packed Ice and Cut Blue Ice can both be found in the [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer).
+
+4 Cut Ice can be crafted by crafting 4 of the respective base block in a 2x2 pattern.
+
+Stairs, slabs, and wall derivatives of Cut Ice blocks can be crafted as expected in crafting tables and stonecutters. However, using the stonecutter is much more efficient.
+
+# Usage
+
+Packed snow is mainly used for building and decoration. These blocks have the same slipperiness as their respective base block, however.
