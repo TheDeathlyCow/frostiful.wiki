@@ -32,7 +32,7 @@ They have the following format:
 * `entity`: A [predicate](https://minecraft.fandom.com/wiki/Predicate) (optional). This predicate is used to check if the effect should be applied. The only context given for the predicate is the `this` entity and the origin. Defaults to NULL, which is treated as always true.
 * `config`: A compound. Format depends on the value of `type`:
     - If `type` is `frostiful:status_effect`, the effect will apply a [status effect](https://minecraft.fandom.com/wiki/Effect) to the affected entity at a particular freezing threshold. Its format is as follows:
-        - `progress_threshold`: Float. The minimum frost scale threshold that the effect should begin to be applied at.
+        - `progress_threshold`: Number range. The frost scale at which the effect should apply.
         - `amplifier`: Integer. The amplifier of the status effect.
         - `duration`: Integer (optional). The duration of the status effect to be applied in ticks. Defaults to 100.
         - `effect`: Resource Location. This is the ID of the status effect to be applied. 
@@ -58,7 +58,9 @@ Give nausea when sprinting with at least 75% frost:
 		}
 	},
 	"config": {
-		"progress_threshold": 0.75,
+		"progress_threshold": {
+			"min": 0.75
+		},
 		"amplifier": 0,
 		"duration": 50,
 		"effect": "minecraft:nausea"
