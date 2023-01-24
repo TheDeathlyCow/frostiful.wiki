@@ -67,7 +67,7 @@ This config contains anything related to combat.
 * Max frost spell distance [`maxFrostSpellDistance`]: The maximum distance the spell cast by the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) should be able to go before exploding.
 * Frost Wand cool down (ticks) [`frostWandCooldown`]: The cooldown time (in ticks) of the Frost Wand spell.
 * Frost Wand root time (ticks) [`frostWandRootTime`]: The time the Rooted effect of the Frost Wand should last. 
-* Frostologer heat drain per tick [`frostologerHeatDrainPerTick`]: How much heat the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology#Frostologer) should drain per tick when using its freezing attack.
+* Frostologer heat drain per tick [`frostologerHeatDrainPerTick`]: How much heat the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) should drain per tick when using its freezing attack.
 * Packed snowball freeze amount [`packedSnowballFreezeAmount`]: The amount of Frost that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity.
 * Packed snowball damage [`packedSnowballDamage`]: The amount of Damage that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity.
 * Packed snowball vulnerable types damage [`packedSnowballVulnerableTypesDamage`]: The amount of Damage that the [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) should apply when thrown at an entity type that belongs to the tag `#minecraft:freeze_hurts_entity_types`.
