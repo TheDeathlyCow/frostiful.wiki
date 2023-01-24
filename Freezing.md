@@ -117,6 +117,8 @@ The Enervation and and Curse of Frozen Touch enchantments transfer warmth betwee
 
 Being on fire provides some warmth each tick by default. This value is configurable. 
 
+If the entity has Fire Resistance, fire will be immediately extinguished when the entity is cold (has frost > 0). 
+
 ## Conduit Power
 
 When the player is submerged in water and has the status effect Conduit Power, they will gain `12` warmth per tick.
