@@ -12,4 +12,4 @@ Frost Bite is the opposite of Warmth, and reduces Frost Resistance by 1 point pe
 
 ## Obtaining
 
-Frost Bite can be brewed from Icicles.
+Frost Bite can be brewed from Icicles. It is also given to players attacked by a [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
