@@ -8,7 +8,7 @@ The Cloak of Frostology is dropped by the [Frostologer](https://github.com/TheDe
 
 When equipped in the Chest slot, it gives the player -3 frost resistance and reverses many of the effects of Freezing. The player will gain benefit from freezing rather than being punished by it. 
 
-It has the following effects:
+It replaces normal freezing effects with the following when worn:
 
 * Melt damage at 1% freezing or less
 * Scaling increased movement speed
