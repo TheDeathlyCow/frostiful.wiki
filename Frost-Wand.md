@@ -1,4 +1,4 @@
-The Frost Wand is the staff of the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) as its primary weapon. It is not currently obtainable in Survival Mode, but can be found in the weapons tab of the Creative inventory.
+The Frost Wand is the staff of the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) and is used as its primary weapon.
 
 # Usage
 
