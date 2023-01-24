@@ -24,6 +24,12 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
 * [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
 
+# Entities
+
+* [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
+* [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
+* [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
+
 # Commands
 
 This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
