@@ -2,7 +2,9 @@ Fur armour is used to decrease the impact of [Freezing](https://github.com/TheDe
 
 # Obtaining
 
-Fur Armour is crafted the same way any normal armour using _Fur Tufts_. Fur tufts are dropped by wild Wolves and Polar Bears when they play fight. Cubs and puppies play fight much more often than their adult counterparts. Note: only *wild* wolves will playfight, tamed wolves will not.
+Fur Armour is crafted the same way any normal armour using _Fur Tufts_. Fur tufts are dropped by wild Wolves, Ocelots, and Polar Bears when they play fight. Puppies, kittens, and cubs will play fight much more often than their adult counterparts. Note: only *wild* wolves will playfight, tamed wolves will not.
+
+Polar Bears can be shared to get a fur tuft as well. However it hurts them and they don't like it :(
 
 Fur Armour can be upgraded in the Smithing Table with Chainmail Armour to get Fur Padded Chainmail Armour.
 
