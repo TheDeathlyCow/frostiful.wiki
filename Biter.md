@@ -1,5 +1,7 @@
 The Biter is the summonable minion of the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer). They have very large mouths and no legs; instead, they walk on their arms. 
 
+![Picture of a Biter](https://cdn.discordapp.com/attachments/1010144816300040222/1067730333933506560/2023-01-24_22.58.34.png)
+
 # Spawning 
 
 Biters are summoned by the Frostologer as one of their attack spells. 
