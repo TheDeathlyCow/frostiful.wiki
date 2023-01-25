@@ -18,4 +18,4 @@ Stairs, slabs, and wall derivatives of Cut Ice blocks can be crafted as expected
 
 # Usage
 
-Packed snow is mainly used for building and decoration. These blocks have the same slipperiness as their respective base block, however.
+Cut Ice is mainly used for building and decoration. These blocks have the same slipperiness as their respective base block, however.
