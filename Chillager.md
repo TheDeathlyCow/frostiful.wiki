@@ -8,7 +8,7 @@ They can sometimes spawn as Captains, and be used to trigger Raids.
 
 # Drops
 
-Like Pillagers, Chillagers will sometimes drop their Crossbow when killed. Additionally, they also drop icicles.
+Like Pillagers, Chillagers will sometimes drop their Crossbow when killed.
 
 If the Chillager is a Captain, then they will also drop an Ominous Banner and give the player Bad Omen. 
 
