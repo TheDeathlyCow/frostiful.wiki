@@ -5,7 +5,7 @@ The Frostologer in their Lair
 
 # Spawning
 
-One Frostologer will spawn in every Frostologer Castle. 
+One Frostologer will spawn in every [Frostologer Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle). 
 
 A Chillager will transform into a Frostologer when struck by Lightning.
 
