@@ -30,6 +30,10 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
 * [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
 
+Structures
+
+* [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
+
 # Commands
 
 This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
