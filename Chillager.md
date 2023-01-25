@@ -16,3 +16,5 @@ If the Chillager is a Captain, then they will also drop an Ominous Banner and gi
 
 Chillagers, like Pillagers, are hostile towards Players, Iron Golems, and Villagers. They fire [Frost Tipped Arrows](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Tipped-Arrow) instead of regular arrows. They are also immune to freezing and can walk on powder snow. 
 
+When struck by Lightning, Chillagers will turn into a [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
+
