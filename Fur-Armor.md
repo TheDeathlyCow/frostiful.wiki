@@ -20,3 +20,5 @@ Both Fur Armour and Padded Fur Armour provide the same amount of Frost Resistanc
 | Fur Hood and Fur Padded Chainmail Helmet      | 1.5                     | 15%                    |
 
 Tip: The 'core body' pieces (head and chest) provide more frost resistance per piece of fur tuft compared to the 'extremity' pieces (legs and feet). And so they should be crafted first.
+
+Fur Boots and Fur Padded Chainmail Boots can be used to walk on Powder Snow, in addition to Leather Boots.
