@@ -63,6 +63,7 @@ These are a set of client-side settings that contain options for things like acc
 This config contains anything related to combat.
 
 * Do chillager patrols [`doChillagerPatrols`]: Whether or not Chillagers should replace Pillagers in patrols in snowy biomes
+* Strays carry frost arrows [`straysCarryFrostArrows`]: Whether or not Strays will carry Frost Tipped Arrows.
 * Heat drain per level of Enervation [`heatDrainPerLevel`]: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
 * Enervation heat drain efficiency [`heatDrainEfficiency`]: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
 * Ice Breaker damage per level [`iceBreakerDamagePerLevel`]: How much damage the [Ice Breaker Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) should do per level when breaking rooted entities.
@@ -83,6 +84,8 @@ This config contains anything related to combat.
 This config contains all of the values associated with freezing.
 
 * Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
+* Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
+* Wind destroys torches [`windDestroysTorches`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) can destroy open flames.
 * Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
 * Biome temperature multiplier [`biomeTemperatureMultiplier`]: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
 * Passive freezing start temp [`passiveFreezingStartTemp`]: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
@@ -105,6 +108,7 @@ This config contains all of the values associated with freezing.
 * Ultrawarm dimension thaw rate [`ultrawarmThawRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
 * Dry biome night temperature [`dryBiomeNightTemperature`]: The temperature at night in dry biomes (biomes where it does not rain). 
 * Do dry biome night freezing [`doDryBiomeNightFreezing`]: Global toggle to disable dry biome freezing at night.
+* Freezing wind frost (per 5 ticks) [`freezingWindFrost`]: The frost rate of Freezing Wind per 5 ticks
 
 # Icicle Config
 
