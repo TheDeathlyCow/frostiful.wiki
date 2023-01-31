@@ -71,11 +71,11 @@ Passive freezing is frost gained (or lost) from the environment. Being in cold b
 
 For more information, see the [Passive Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing).
 
+# Freezing Sources
+
 # Freezing Wind 
 
 [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) will freeze players that it collides with. 
-
-# Freezing Sources
 
 ## The Frostologer
 
