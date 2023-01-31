@@ -22,11 +22,11 @@ Freezing Wind spawning can be disabled with `doWindSpawning` in the config.
 
 Freezing Wind blowout can be disabled by setting `windDestroysTorches` to `false` in the config, or by setting the game rule `doMobGriefing` to `false`.
 
-The biomes that freezing wind will spawn in all the time is controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
+The biomes that freezing wind will spawn in all the time are controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
 
-The biomes that freezing wind will spawn in during storms is controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
+The biomes that freezing wind will spawn in during storms are controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
 
-Fire and Torches are hardcoded to be blownout by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tag `#frostiful:has_open_flame`. Note that in order to work, all blocks in this tag must also have the `lit` boolean property. 
+Fire and Torches are hard coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tag `#frostiful:has_open_flame`. Note that in order to work, all blocks in this tag must also have the `lit` boolean property. 
 
 
 
