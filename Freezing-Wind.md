@@ -12,6 +12,8 @@ When it is thundering, freezing wind will spawn four times as often.
 
 Freezing Wind will always travel from East to West, pushing entities it encounters and blowing out certain light source blocks. After a few seconds, it will dissipate. Freezing Wind that spawns in the air will last three times as long. If it collides with a player using Elytra, it will blow them much further. 
 
+If Freezing Wind collides with a player, it will freeze them.
+
 ## Torch Blowout
 
 If the Freezing Wind collides with an open flame, it will be blown out. This includes fire, campfires, candles, candle cakes, and torches. Torches will be replaced with [Frozen Torches](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch).
