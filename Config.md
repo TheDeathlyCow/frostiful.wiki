@@ -21,11 +21,14 @@ Some things in this mod can be configured through datapacks.
 ### Blocks
 
 * The blocks that icicles cannot fall when attached to are defined as blocks with the tag `#frostiful:icicle_growable`. 
+* Fire and Torches are hard coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tag `#frostiful:has_open_flame`. Note that in order to work, all blocks in this tag must also have the `lit` boolean property. 
 
 ### Biomes
 
 * The biomes in which Sun Lichen covered rocks generate are `#frostiful:has_feature/sun_lichen_covered_rock`. 
 * The biomes in which the Frostologer's Castle generate are `#frostiful:has_structure/frostologer_castle`. 
+* The biomes that freezing wind will spawn in all the time are controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
+* The biomes that freezing wind will spawn in during storms are controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
 
 ## Temperature Effects
 
