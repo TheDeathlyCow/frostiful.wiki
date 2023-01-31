@@ -29,6 +29,7 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
 * [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
 * [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
+* [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind)
 
 Structures
 
