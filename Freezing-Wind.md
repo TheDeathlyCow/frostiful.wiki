@@ -1,0 +1,35 @@
+Freezing Wind is a new Weather effect that can extinguish open flames and push things around. It cawn spawn both high up in the air and close to the ground. 
+
+# Spawning 
+
+Freezing wind will spawn in all biomes in the air with increasing frequency the higher up you go. 
+
+Closer to the ground, freezing wind can only spawn in select biomes. It will always spawn in mountain biomes, regardless of weather conditions. It will spawn in colder biomes only when it rains or snows. 
+
+When it is thundering, freezing wind will spawn four times as often.
+
+# Behaviour
+
+Freezing Wind will always travel from East to West, pushing entities it encounters and blowing out certain light source blocks. After a few seconds, it will dissipate. Freezing Wind that spawns in the air will last three times as long. If it collides with a player using Elytra, it will blow them much further. 
+
+## Torch Blowout
+
+If the Freezing Wind collides with an open flame, it will be blown out. This includes fire, campfires, candles, candle cakes, and torches. Torches will be replaced with [Frozen Torches](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch).
+
+# Configuration
+
+Freezing Wind spawning can be disabled with `doWindSpawning` in the config.
+
+Freezing Wind blowout can be disabled by setting `windDestroysTorches` to `false` in the config, or by setting the game rule `doMobGriefing` to `false`.
+
+The biomes that freezing wind will spawn in all the time is controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
+
+The biomes that freezing wind will spawn in during storms is controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
+
+Fire and Torches are hardcoded to be blownout by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tag `#frostiful:has_open_flame`. Note that in order to work, all blocks in this tag must also have the `lit` boolean property. 
+
+
+
+
+
+
