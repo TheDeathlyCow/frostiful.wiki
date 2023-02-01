@@ -21,7 +21,7 @@ Some things in this mod can be configured through datapacks.
 ### Blocks
 
 * The blocks that icicles cannot fall when attached to are defined as blocks with the tag `#frostiful:icicle_growable`. 
-* Fire and Torches are hard coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tag `#frostiful:has_open_flame`. Note that in order to work, all blocks in this tag must also have the `lit` boolean property. 
+* Torches are hard-coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tags `#frostiful:is_open_flame` and `#frostiful:has_open_flame`. The difference between the two tags is subtle, but important. Blocks with the tag `#frostiful:is_open_flame` are *always* an open flame, and defaults to just being the same as `#minecraft:fire`. That means that blocks with this tag will be replaced by air when struck by Freezing Wind. Blocks with the tag `#frostiful:has_open_flame` are only *sometimes* an open flame, such as Campfires, Candles, and Candle Cakes. In order for blocks in this tag to be blown out properly, they must have the `lit` block state boolean property.
 
 ### Biomes
 
