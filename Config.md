@@ -1,5 +1,13 @@
 Frostiful is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
+# ⚠️ Important Message ⚠️
+
+As of version 0.5, Frostiful now depends on [Thermoo](https://github.com/TheDeathlyCow/thermoo). Many of the parts of the config and datapack integration that were once here have been moved there. 
+
+* Thermoo config: https://github.com/TheDeathlyCow/thermoo/wiki/Config
+* Thermoo tags: https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)
+* Thermoo temperature effects: https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)
+
 # Datapack Integration
 
 Some things in this mod can be configured through datapacks.
@@ -7,7 +15,6 @@ Some things in this mod can be configured through datapacks.
 ## Tags
 
 ### Entity Types
-* The Entity Type tag `frostiful:freeze_immune` indicates which mobs are completely immune to freezing. It includes entities like bosses and mobs that are immune to freezing in vanilla. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/freeze_immune.json)
 * The Entity Type tag `frostiful:benefits_from_cold` indicates which mobs benefit from freezing, like the Frostologer. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/benefits_from_cold.json)
 * The Entity Type tag `frostiful:heavy_entity_types` indicates which mobs can pack snow when walking on it. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/heavy_entity_types.json)
 * The Entity Type tag `frostiful:root_immune` indicates which mobs are immune to the root effect of the Frost Wand. You can find it [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/entity_types/root_immune.json)
@@ -22,6 +29,8 @@ Some things in this mod can be configured through datapacks.
 
 * The blocks that icicles cannot fall when attached to are defined as blocks with the tag `#frostiful:icicle_growable`. 
 * Torches are hard-coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tags `#frostiful:is_open_flame` and `#frostiful:has_open_flame`. The difference between the two tags is subtle, but important. Blocks with the tag `#frostiful:is_open_flame` are *always* an open flame, and includes only `#minecraft:fire` by default. That means that blocks with this tag will be replaced by air when struck by Freezing Wind. Blocks with the tag `#frostiful:has_open_flame` are only *sometimes* an open flame, such as Campfires, Candles, and Candle Cakes. In order for blocks in this tag to be blown out properly, they must have the `lit` block state boolean property.
+* `#frsotiful:frostologer_cannot_freeze` includes light sources that can never be frozen by the Frostologer, such as the Beacon and portals.
+* `#frostiful:hot_floor` controls which blocks provide heat when stepped on, such as magma blocks.
 
 ### Biomes
 
