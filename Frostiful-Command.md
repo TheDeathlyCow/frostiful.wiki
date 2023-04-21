@@ -1,3 +1,6 @@
+
+In Frostiful 0.5, this command has been removed and replaced by [`/thermoo environment`](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
+
 This is just a general debug command used for things that are not particularly useful for datapack purposes, but may reveal some cool information.
 
 # Syntax
