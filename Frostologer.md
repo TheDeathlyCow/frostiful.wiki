@@ -13,7 +13,7 @@ A Chillager will transform into a Frostologer when struck by Lightning.
 
 The Frostologer will drop 20 experience points and a Frost Wand when killed. 
 
-If killed with a Frost Wand, the Frostologer will additionally drop a Cloak of Frostology enchanted with Curse of Binding when killed.
+If killed with a temperature scale at or scale -15%, the Frostologer will additionally drop a Cloak of Frostology enchanted with Curse of Binding when killed.
 
 # Behavior 
 
