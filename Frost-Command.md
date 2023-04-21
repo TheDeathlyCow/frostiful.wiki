@@ -1,5 +1,5 @@
 
-In Frostiful 0.5, this command has been removed and replaced by [`/thermoo temperature`](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
+⚠️ As of Frostiful 0.5, this command has been removed and replaced by [`/thermoo temperature`](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 
 This command deals with an entity's current [frost](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing). It is effectively a command to read and modify the `TicksFrozen` NBT field of an entity without having to use `/data`. 
 
