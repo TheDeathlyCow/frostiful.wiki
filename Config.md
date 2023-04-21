@@ -66,6 +66,7 @@ These are a set of client-side settings that contain options for things like acc
 * Do cold heart overlay [`doColdHeartOverlay`]: Whether to render the cold heart overlay or not
 * Shaking start percent (0-1) [`shakingStartPercent`]: Double between 0 and 1 that determines at what freeze scale entities should begin shaking
 * Render water drip particles when wet [`renderDripParticles`]: Whether to render water dripping particles on wet players
+* Disable frost overlay when wearing Cloak of Frostology [`disableFrostOverlayWhenWearingFrostologyCloak`]: Whether to disable the frost overlay (powder snow border) from showing when wearing the Cloak of Frostology
 
 # Combat config
 
@@ -87,6 +88,8 @@ This config contains anything related to combat.
 * Polar bear shearing damage [`polarBearShearingDamage`]: The amount of Damage that shearing Polar Bears does to them.
 * Frostologer passive freezing per tick [`frostologerPassiveFreezingPerTick`]: The amount of passive freezing that the Frostologer should have per tick.
 * Frostologer max passive freezing percent (0-1) [`frostologerMaxPassiveFreezing`]: The highest scale at which passive freezing should apply to the Frostologer. 
+* Max Frost Bite Max Amplifier (inclusive) [`biterFrostBiteMaxAmplifier`]: The maximum level of Frost Bite to apply to players frozen by the Frost Wand when attacked by a Biter (inclusive)
+* Chillager fire damage multiplier [`chillagerFireDamageMultiplier`]: How much extra damage Chillagers take from fire
 
 # Freezing Config
 
@@ -94,30 +97,18 @@ This config contains all of the values associated with freezing.
 
 * Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
 * Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
+* Do wind spawning in air [`spawnWindInAir`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn in the air
+* Wind spawn cap [`windSpawnCap`]: The maximum number of Freezing Wind entities allowed in the world
 * Wind destroys torches [`windDestroysTorches`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) can destroy open flames.
 * Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
-* Biome temperature multiplier [`biomeTemperatureMultiplier`]: The `mul` parameter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
-* Passive freezing start temp [`passiveFreezingStartTemp`]: The `cutoff` paramter in the [passive freezing calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#passive-freezing).
-* Night time temperature decrease [`nightTimeTemperatureDecrease`]: The global temperature decrease applied to all biomes at n
 * Passive freezing wetness scale multiplier [`passiveFreezingWetnessScaleMultiplier`]: The `multiplier` variable in the [passive freezing calculation for wetness](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing#wetness).
-* Rain wetness increase per tick [`rainWetnessIncrease`]: How many points to increase wetness by each tick when in the rain.
-* Touching water wetness increase per tick [`touchingWaterWetnessIncrease`]: How many points to increase wetness by each tick when touching, but not submerged in, water. 
-* Dry rate [`dryRate`]: How many points of wetness to remove each tick when not touching water in any way.
-* On fire dry rate [`onFireDryDate`]: How many points of wetness to remove each tick when on fire.
 * Soak percent from splash water bottle (0-1) [`soakPercentFromWaterPotion`]: A 0-1 percentage of how wet splash water bottles should make a player.
-* Cannot freeze-thaw rate [`cannotFreezeThawRate`]: The amount of frost per tick that should be removed from entities that are immune to the cold.
-* On fire thaw rate [`onFireThawRate`]: The amount of frost per tick that should be removed from entities that are on fire.
 * Conduit Power warmth per tick [`conduitPowerWarmthPerTick`]: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
-* Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
-* Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#block-light)
-* Powder Snow freeze rate [`powderSnowFreezeRate`]: How many points of frost should be applied to entities in powder snow each tick
 * Sun Lichen heat per level [`sunLichenHeatPerLevel`]: The amount of frost that Sun Lichen removes from entities per level of warmth (The levels are cold=0, cool=1, warm=2, hot=3).
 * Campfire warmth search size [`campfireWarmthSearchRadius`]: The box side length that campfires search to look for entities to warm.
 * Campfire warmth time [`campfireWarmthTime`]: The amount of time in ticks that Warmth granted by campfires should last
-* Ultrawarm dimension thaw rate [`ultrawarmThawRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
-* Dry biome night temperature [`dryBiomeNightTemperature`]: The temperature at night in dry biomes (biomes where it does not rain). 
-* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Global toggle to disable dry biome freezing at night.
 * Freezing wind frost (per 5 ticks) [`freezingWindFrost`]: The frost rate of Freezing Wind per 5 ticks
+* Heat from hot floor (magma block, campfire) [`heatFromHotFloor`]: How much heat to apply per tick to entites standing on hot floor blocks, such as magma blocks
 
 # Icicle Config
 
@@ -131,7 +122,8 @@ This config contains values associated with [icicles](https://github.com/TheDeat
 * Frost arrow freeze amount [`frostArrowFreezeAmount`]: The amount of frost applied to victims of a [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
 * Thrown icicle freeze amount [`thrownIcicleFreezeAmount`]: The amount of frost to apply to victims when they have an icicle thrown at them.
 * Icicle collision freeze amount [`icicleCollisionFreezeAmount`]: The amount of frost applied to entities that hurt themselves on an icicle.
-* Maximum light level to form (exclusive) [`maxLightLevelToForm`]: The maximum light level that icicles can form at, exclusive upper bound.
+* Maximum light level to form (exclusive) [`maxLightLevelToForm`]: The maximum (block) light level that icicles can form at, exclusive upper bound.
+* Minimum sky light level to form (inclusive) [`minSkylightLevelToForm`]: The minimum amount of sky light that icicles require to form. 
 * Thrown icicle damage [`thrownIcicleDamage`]: The amount of damage to apply to victims when they have an icicle thrown at them.
 * Thrown icicle hurts extra damage [`thrownIcicleExtraDamage`]: The amount of damage to apply to entities belonging to the tag `#minecraft:freeze_hurts_extra_types`. Note: this is not additive with `thrownIcicleDamage`! 
 * Thrown icicle cooldown [`thrownIcicleCooldown`]: The cooldown in ticks between icicle throws.
