@@ -4,6 +4,10 @@
 
 **You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and most other blocks that produces artificial light. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
 
+# Thermoo
+
+If you are interested in how temperature works under the hood, including passive freezing and temperature effects, see the Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
+
 # Configuration
 
 This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
