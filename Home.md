@@ -43,8 +43,7 @@ Structures
 
 This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
 
-* [`/frost`](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Command)
-* [`/frostiful`](https://github.com/TheDeathlyCow/frostiful/wiki/Frostiful-Command)
+* [Commands added by Thermoo](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 * [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
 
 # Compatibility
