@@ -97,6 +97,10 @@ The Enervation Curse of Frozen Touch enchantments transfer warmth between their 
 
 When falling on icicles or when an icicle is thrown at an entity, they will receive a configurable amount of frost.
 
+## Packed Snowballs
+
+Throwing Packed snowballs at entities will freeze them slightly
+
 # Heat Sources
 
 ## Block Light
@@ -127,6 +131,6 @@ If the entity has Fire Resistance, fire will be immediately extinguished when th
 
 When the player is submerged in water and has the status effect Conduit Power, they will gain `12` warmth per tick.
 
-## Unable to freeze
+## Hot floor
 
-Some entities cannot freeze. This includes spectators and creative mode players, as well as any entity type that belongs to the tag `frostiful:freeze_immune`. This tag by default includes the following entries: `#minecraft:freeze_immune_entity_types`, `minecraft:wither`, `minecraft:ender_dragon`, `minecraft:warden`, and `#c:bosses`. Any entity that cannot freeze will gain `100` warmth per tick (configurable).
+Standing on hot floor blocks, such as Magma Blocks, provides heat each tick, unless the entity is wearing boots enchanted with Frost Walker
