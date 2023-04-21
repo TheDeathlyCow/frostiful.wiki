@@ -44,11 +44,11 @@ When in a heated block, or when in combat, the Frostologer will attempt to destr
 The Frostologer is not immune to freezing, rather they benefit from being cold. The Frostologer has the following freezing effects in place of standard freezing effects:
 
 * Scaling increased movement speed
-* Fire Resistance at 40% frost or more
-* Regeneration I at 95% frost or more
-* Resistance V at 95% frost or more
 * Scaling increased attack damage
+* Resistance I at 50% frost or more
 * Strength I at 50% frost or more
+* Speed II at 95% frost or more
+* Resistance III at 95% frost or more
 * Strength II at 95% frost or more
 
 
