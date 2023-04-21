@@ -1,5 +1,7 @@
 Passive freezing is the primary survival mechanic of the mod. It can be disabled by setting the gamerule `frostiful.doPassiveFreezing` to `false`, or by disabling it in the config. Passive freezing only applies to "natural" dimensions like the Overworld, and not the Nether or The End. 
 
+As of Frostiful 0.5, much of this is controlled by the Thermoo Environment Controller. The default implementation is detailed here: https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation
+
 # Biome Temperature
 
 The first thing to understand about passive freezing is biome temperature. Each biome has a temperature that is utilized by this mod to automatically determine how cold a biome is. The temperature of all vanilla biomes lies somewhere on a scale between -2 and +2. The amount of passive frost given in a biome is linearly related to the biome's temperature. In fact, some biomes can even provide passive warmth! 
