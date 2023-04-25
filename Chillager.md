@@ -18,3 +18,5 @@ Chillagers, like Pillagers, are hostile towards Players, Iron Golems, and Villag
 
 When struck by Lightning, Chillagers will turn into a [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
 
+Chillagers take extra damage from fire.
+
