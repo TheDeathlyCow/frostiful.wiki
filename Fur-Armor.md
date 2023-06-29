@@ -6,7 +6,11 @@ Fur Armour is crafted the same way any normal armour using _Fur Tufts_. Fur tuft
 
 Polar Bears can be shared to get a fur tuft as well. However it hurts them and they don't like it :(
 
-Fur Armour can be upgraded in the Smithing Table with Chainmail Armour to get Fur Padded Chainmail Armour.
+## Upgrading
+
+Chainmail Armour can be upgraded into Fur Padded Chainmail Armour with Fur Padding and a Fur Padded Chainmail Armour Upgrade Template in the Smithing table. This template can be found in Igloos and [Frostologer Castles](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle). The template is duplicated like other smithing templates, with [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) as its base material. 
+
+Fur Padding is the upgrade ingredient, and is crafted from Fur tufts. 
 
 # Usage
 
