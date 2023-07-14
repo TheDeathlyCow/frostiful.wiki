@@ -27,6 +27,8 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
 * [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
 * [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
+* [Ice Skates & Armored Ice Skates](https://github.com/TheDeathlyCow/frostiful/wiki/Ice-Skates) 
+* [Frosty Armor Trim](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim) 
 
 # Entities
 
