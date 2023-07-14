@@ -8,6 +8,8 @@ Ice Skates can be obtained by applying an Iron Sword to either Fur Boots or Fur 
 
 Ice Skates can be equipped in the boot slot and enables any entity wearing them to move much faster on ice (and also much slower off-ice). Players can sprint to go even faster or sneak to stop. Ice Skates can be particularly useful when combined with the Frost Walker enchantment, enabling very fast travel over oceans and rivers. 
 
+Ice Skates provide the same armor and frost resistance as Fur Boots.
+
 Stepping on entities will cause them to take a small amount of damage.
 
 Ice skates can also be trimmed, just like regular armor. 
