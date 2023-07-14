@@ -17,3 +17,8 @@ Ice skates can also be trimmed, just like regular armor.
 Ice Skates have a similar appearance to their fur armor counterparts, except for the addition of a skating blade on the bottom.
 
 When skating, the 'bobbing' animation will be disabled. When not inputting any movement, you will glide and your limbs will freeze in place and not swing from movement, even if your character is still moving. 
+
+
+![A generic player skating on an icy river](https://github.com/TheDeathlyCow/frostiful/assets/53499406/759230ef-44e6-4606-9b06-68b7d9d3e2bc)
+
+A generic player skating on an icy river
