@@ -53,13 +53,15 @@ This mod adds a couple of commands, mainly for debugging purposes, but they can 
 Known compatibility issues and potential workarounds/fixes will be listed here as they become known. If you find a compatibility issue, feel free to raise an [issue](https://github.com/TheDeathlyCow/frostiful/issues) or tell me about it on my [Discord](https://discord.gg/aqASuWebRU) and I will add it here.
 
 
-| Mod Name             | Problem                                               | Versions              | Fix or Workaround                                                                                                                      |
-|----------------------|-------------------------------------------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| Lithium              | Mixin error                                           | Frostiful 0.1.0-0.2.1 | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`.                                  |
-| Origins              | Merling Origin freezes to death very quickly in water | Frostiful 0.1.0-0.2.1 | Frostiful 0.2.2+ now natively works with the Merling Origin appropriately                                                              |
-| EnvironmentZ         | Both mods add a temperatue bar                        | All                   | The mods don't seem to immediately crash when used together, however you should turn off passive freezing for Frostiful in the config. |
-| Immersive Weathering | Freezing Water is applied twice                       | All                   | In Immersive Weathering's Common Config, set `water_increment` to 0.                                                                   |
-| Health Overlay       | Cold hearts not rendering                             | Frostiful 0.1.0-0.2.6 | Frostiful 0.2.7+ now has native compatibility with Health Overlay                                                                      | 
+| Mod Name             | Problem                                               | Versions                                 | Fix or Workaround                                                                                                                      |
+| -------------------- | ----------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Lithium              | Mixin error                                           | Frostiful 0.1.0-0.2.1                    | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`.                                  |
+| Origins              | Merling Origin freezes to death very quickly in water | Frostiful 0.1.0-0.2.1                    | Frostiful 0.2.2+ now natively works with the Merling Origin appropriately                                                              |
+| EnvironmentZ         | Both mods add a temperatue bar                        | All                                      | The mods don't seem to immediately crash when used together, however you should turn off passive freezing for Frostiful in the config. |
+| Immersive Weathering | Freezing Water is applied twice                       | All                                      | In Immersive Weathering's Common Config, set `water_increment` to 0.                                                                   |
+| Health Overlay       | Cold hearts not rendering                             | Frostiful 0.1.0-0.2.6                    | Frostiful 0.2.7+ now has native compatibility with Health Overlay                                                                      |
+| Lucky Blocks         | Crash on start up                                     | Tested for Frostiul 0.7.1+, likely all   | No fix at this time                                                                                                                    |
+| VanillaIcecreamFix   | Crash on start up                                     | Tested for Frostiul 0.7.1+, possibly all | No fix at this time                                                                                                                    |
 
 
 
