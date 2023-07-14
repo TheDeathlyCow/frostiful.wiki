@@ -12,9 +12,9 @@ There are a variety of different structures outside the keep, mainly labs, armor
 
 The various chests around the castle contain different types of loot. 
 
-Chests in the Keep will contain crossbows, sweet berries, icicles, fur tufts, frozen torches, packed snowballs, goat horns, and occasionally rarer items such as enchanted books that will be randomly enchanted with enchantments relevant to the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand).
+Chests in the Keep will contain crossbows, sweet berries, icicles, fur tufts, frozen torches, packed snowballs, goat horns, and occasionally rarer items such as enchanted books that will be randomly enchanted with enchantments relevant to the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand). These chests may also contain [Fur Armor Upgrade Templates](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor#upgrading) and [Frosty Armor Trim Smithing Templates](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim)
 
-The smithery chests will contain sweet berries, fur, icicles, and other random items. Most importantly, they will sometimes contain Chainmail Armor that can be used to make [Fur Padded Chainmail Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor).
+The smithery chests will contain Fur Armor upgrade templates, sweet berries, fur, icicles, and other random items. They will sometimes contain Chainmail Armor that can be used to make [Fur Padded Chainmail Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor). 
 
 The Archery Range chests will contain either a bow or a crossbow, as well as Arrows of Slowness and [Frost Tipped Arrows](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Tipped-Arrow).
 
