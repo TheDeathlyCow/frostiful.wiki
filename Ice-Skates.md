@@ -16,4 +16,4 @@ Ice skates can also be trimmed, just like regular armor.
 
 Ice Skates have a similar appearance to their fur armor counterparts, except for the addition of a skating blade on the bottom.
 
-When skating, the 'bobbing' animation will be disabled. When not inputting any movement, you will glide and your limbs will freeze in place and not swing from movement. 
+When skating, the 'bobbing' animation will be disabled. When not inputting any movement, you will glide and your limbs will freeze in place and not swing from movement, even if your character is still moving. 
