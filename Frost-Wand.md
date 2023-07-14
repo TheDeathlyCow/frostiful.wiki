@@ -17,3 +17,5 @@ The Frostologer, Vex, and other Freeze Immune entity types are immune to this ro
 # Appearance
 
 The Frost Wand appears as a 2D sprite when in the GUI, when dropped as an item, and in item frames. When held by players (and entities), it appears with a 3D model. This is similar to Tridents and Spyglasses.  
+
+![A player charging a Frost Wand](https://github.com/TheDeathlyCow/frostiful/assets/53499406/12aa2d4e-97a8-4c73-bbeb-a52e66cc0a04)
