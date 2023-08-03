@@ -2,7 +2,7 @@ The Cloak of Frostology is a wearable cape item that can be used to reverse the 
 
 # Obtaining
 
-The Cloak of Frostology is dropped by the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) when they are killed with a [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand). It will *always* have Curse of Binding.
+The Cloak of Frostology is dropped by the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) when they are killed by a player with a temperature scale above -15%. 
 
 # Usage
 
