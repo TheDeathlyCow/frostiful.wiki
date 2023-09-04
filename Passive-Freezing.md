@@ -3,7 +3,7 @@ Passive freezing is the primary survival mechanic of the mod. It can be disabled
 
 # Biome Temperature
 
-The first thing to understand about passive temperature changes is biome temperature. Each biome has a temperature that is utilized by Thermoo to automatically determine how cold a biome is. The temperature of all vanilla biomes lies somewhere on a scale between -2 and +2. The amount of passive temperature change given in a biome is linearly related to the biome's temperature.
+The first thing to understand about passive temperature changes is biome temperature. Each biome has a temperature that is utilized by Frositful to automatically determine how cold a biome is. The temperature of all vanilla biomes lies somewhere on a scale between -2 and +2. The amount of passive temperature change given in a biome is linearly related to the biome's temperature.
 
 The formula for the amount passive temperature change each tick is as follows:
 
