@@ -129,3 +129,25 @@ This config contains values associated with [icicles](https://github.com/TheDeat
 * Thrown icicle cooldown [`thrownIcicleCooldown`]: The cooldown in ticks between icicle throws.
 
 
+# Environment Config
+
+This config contains all of the values associated with environmental temperature changes and effects.
+
+* Biome temperature multiplier [`biomeTemperatureMultiplier`]: The `mul` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation).
+* Passive freezing cutoff temp [`passiveFreezingCutoffTemp`]: The `cutoff` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation).
+* Night time temperature decrease [`nightTimeTemperatureDecrease`]: The global temperature decrease applied to all biomes at night. The `shift` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation).
+* Rain wetness increase per tick [`rainWetnessIncrease`]: How many points to increase wetness by each tick when in the rain.
+* Touching water wetness increase per tick [`touchingWaterWetnessIncrease`]: How many points to increase wetness by each tick when touching, but not submerged in, water. 
+* Dry rate [`dryRate`]: How many points of wetness to remove each tick when not touching water in any way.
+* On fire dry rate [`onFireDryDate`]: How many points of wetness to remove each tick when on fire.
+* On fire warm rate [`onFireWarmRate`]: The amount of temperature per tick that should be added from entities that are on fire.
+* Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation)
+* Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Default-Environment-Controller-Implementation)
+* Ultrawarm dimension warm rate [`ultrawarmWarmRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
+* Dry biome night temperature [`dryBiomeNightTemperature`]: The temperature at night in dry biomes (biomes where it does not rain). 
+* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Global toggle to disable dry biome freezing at night.
+* Powder snow freeze rate [`powderSnowFreezeRate`]: How much frost is added to an entity in powder snow per tick
+
+
+
+
