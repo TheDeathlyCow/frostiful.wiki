@@ -97,7 +97,9 @@ This config contains all of the values associated with freezing.
 
 * Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
 * Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
+* Wind spawn strategy [`windSpawnStrategy`]: The strategy to be used when spawning freezing wind. One of `NONE`, `POINT`, or `ENTITY`. Defaults to `ENTITY`. See the [alternate strategies](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind#Alternative-Strategies) page on the Freezing Wind page.
 * Do wind spawning in air [`spawnWindInAir`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn in the air
+* Do snow packing [`doSnowPacking`]: Whether or not heavy entities will pack the snow layers they step on
 * Wind spawn cap [`windSpawnCap`]: The maximum number of Freezing Wind entities allowed in the world
 * Wind destroys torches [`windDestroysTorches`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) can destroy open flames.
 * Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
