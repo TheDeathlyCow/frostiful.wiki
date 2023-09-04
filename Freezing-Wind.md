@@ -30,7 +30,9 @@ The biomes that freezing wind will spawn in during storms are controlled by the 
 
 Torches are hard-coded to be blown out by Freezing Wind, but other blocks (such as candles or campfires) can be configured with the block tags `#frostiful:is_open_flame` and `#frostiful:has_open_flame`. The difference between the two tags is subtle, but important. Blocks with the tag `#frostiful:is_open_flame` are *always* an open flame, and includes only `#minecraft:fire` by default. That means that blocks with this tag will be replaced by air when struck by Freezing Wind. Blocks with the tag `#frostiful:has_open_flame` are only *sometimes* an open flame, such as Campfires, Candles, and Candle Cakes. In order for blocks in this tag to be blown out properly, they must have the `lit` block state boolean property.
 
+# Alternatives Stragtegies
 
+As a more performance-friendly alternative to entities, if the wind spawn strategy config value is set to `POINT`, then the wind effect will consist of blowing random individual blocks on the surface of the world. Point-winds can be manually spawned with the command `/blow [pos]`. The effects of point wind are basically the same as entity wind, but it does not move and dissipates instantly. 
 
 
 
