@@ -4,7 +4,6 @@ Frostiful is highly configurable. However, not all of the values in the config a
 
 As of version 0.5, Frostiful now depends on [Thermoo](https://github.com/TheDeathlyCow/thermoo). Many of the parts of the config and datapack integration that were once here have been moved there. 
 
-* Thermoo config: https://github.com/TheDeathlyCow/thermoo/wiki/Config
 * Thermoo tags: https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)
 * Thermoo temperature effects: https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)
 
