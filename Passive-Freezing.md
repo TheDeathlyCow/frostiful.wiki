@@ -3,28 +3,21 @@ Passive freezing is the primary survival mechanic of the mod. It can be disabled
 
 # Biome Temperature
 
-The first thing to understand about passive temperature changes is biome temperature. Each biome has a temperature that is utilized by Frositful to automatically determine how cold a biome is. The temperature of all vanilla biomes lies somewhere on a scale between -2 and +2. The amount of passive temperature change given in a biome is linearly related to the biome's temperature.
+The first thing to understand about passive temperature changes is biome temperature. Each biome has a temperature that is utilized by vanilla to determine if the biome is snowy, and what colour the grass should be. Frositful uses this to automatically determine how cold a biome is. 
 
-The formula for the amount passive temperature change each tick is as follows:
+Biomes with a temperature below `0.15` (ie, biomes that have snow), have a base temperature change of -1.
 
-```
-passive_temp_change = floor(mul * (biome_temperature - cutoff - shift) + 1)
-```
-The variables `mul` and `cutoff` are configurable values.  
+Some biomes are extra cold and have a base temperature change of `-3`. Which biomes these are exactly is determined by the biome tag `frostiful:freezing_biomes`. 
 
-The `shift` is applied at night, and globally decreases the temperature of all biomes by a fixed amount. 
+At night, the temperature of all biomes with a temperature below `0.25` (specifically, taigas, snowy, and the freezing biomes) have a basic temperature reduced by 1. 
 
-If you want to know the per-tick freeze rate of a position, you can use the command `/thermoo environment checktemperature ~ ~ ~`. 
+"Dry" biomes that receive no rain also have their ambient temperature change set to -1. This is to mimic a [real life effect](https://earthobservatory.nasa.gov/biome/biodesert.php) of how cold deserts get at night, but it can be disabled.
 
-## Temperature Shifts
-
-The temperature of all biomes shifts at night. By default, it will decrease by 0.25, which leads to a passive freezing increase of 1 per tick. This means that some of the cooler biomes that don't have any freezing during the day can start freezing at night. 
-
-Dry biomes (biomes where it does not rain, such as deserts and savannas) have a much more dramatic temperature decrease at night. These biomes are normally quite hot during the day, providing significant passive warmth. But at night they will instead begin freezing as the lack of moisture in the air makes it hard for the biome to hold warmth. This effect can be disabled.
+If you want to know the ambient temperature change at a particular location, you can use the command `/thermoo environment checktemperature ~ ~ ~`. 
 
 # Wetness
 
-Entities can also become wet. There now have a new piece of data with the path `Thermoo.WetTicks` that tracks how wet they are. It has a minimum value of 0 and a maximum value of 600. However, it is mainly used as a 0-1 percentage scale. When out in the rain, this increases by `1` per tick. When touching, but not submerged in, water this increases by `5` per tick. When submerged in water, it will max out immediately. 
+Entities can also become wet. It has a minimum value of 0 and a maximum value of 600. However, it is mainly used as a 0-1 percentage scale. When out in the rain, this increases by `1` per tick. When touching, but not submerged in, water this increases by `5` per tick. When submerged in water, it will max out immediately. 
 
 Entities that are not exposed to water will have their wetness value decreased by `1` per tick. Being near light sources also speeds this up somewhat.
 
