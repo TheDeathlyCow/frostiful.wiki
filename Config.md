@@ -20,7 +20,7 @@ Some things in this mod can be configured through datapacks.
 
 
 ### Items
-* Items that are considered 'fur' for the purposes of crafting fur armour is determined by the item tag `frostiful:fur`. The default tag is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/fur.json)
+* Items that are considered 'fur tufts' for the purposes of crafting fur padding armour is determined by the item tag `frostiful:fur_tufts`. The default tag is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/fur_tufts.json)
 * When equipped in the feet slot of entities, items with the tag `frostiful:powder_snow_walkable` can be used to not sink in Powder Snow. The default tag includes leather and fur-type boots, and is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/powder_snow_walkable.json)
 * Items that are considered icicles for the purpose of crafting are defined as having the tag `#c:icicles`. 
 
@@ -37,6 +37,7 @@ Some things in this mod can be configured through datapacks.
 * The biomes in which the Frostologer's Castle generate are `#frostiful:has_structure/frostologer_castle`. 
 * The biomes that freezing wind will spawn in all the time are controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
 * The biomes that freezing wind will spawn in during storms are controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
+* The biomes that are extra cold, even during the day, are determined by `#frostiful:freezing_biomes`
 
 ## Temperature Effects
 
@@ -48,13 +49,15 @@ Datapacks can specify the base attribute modifiers for any item. This might be u
 
 # Base Config Files
 
-This documents the various global config options found in `[minecraft]/config/frostiful.json`.
+This documents the various global config options found in `[minecraft]/config/frostiful.json`. 
+
+Config options that may be more relevant to mod pack authors have been marked with :star:. 
 
 # [IMPORTANT] Update Config
 
 The update config controls the automatic updating of config values. 
 
-* Enable config auto updates [`enableConfigUpdates`]: Enables/disables automatic config updates. **If you are tinkering with the config, this should probably be turned off**. 
+* :star: Enable config auto updates [`enableConfigUpdates`]: Enables/disables automatic config updates. **If you are tinkering with the config, this should probably be turned off**. 
 * `currentConfigVersion`: The current config version. Does not show in the GUI and should be left alone. 
 
 # Client Config
@@ -63,15 +66,16 @@ These are a set of client-side settings that contain options for things like acc
 
 * Frost overlay start percent (0-1) [`frostOverlayStart`]: Double between 0 and 1 that determines at what freeze scale the snowy/frost overlay should start rendering at
 * Do cold heart overlay [`doColdHeartOverlay`]: Whether to render the cold heart overlay or not
-* Shaking start percent (0-1) [`shakingStartPercent`]: Double between 0 and 1 that determines at what freeze scale entities should begin shaking
 * Render water drip particles when wet [`renderDripParticles`]: Whether to render water dripping particles on wet players
 * Disable frost overlay when wearing Cloak of Frostology [`disableFrostOverlayWhenWearingFrostologyCloak`]: Whether to disable the frost overlay (powder snow border) from showing when wearing the Cloak of Frostology
+* Shake hand when shivering [`shakeHandWhenShivering`]: Whether or not to shake the player's hand in first person when [shivering](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing#shivering).
+* Hand shake intensity [`handShakeIntensity`]: How intense the hand shaking should be when shivering.
 
 # Combat config
 
 This config contains anything related to combat.
 
-* Do chillager patrols [`doChillagerPatrols`]: Whether or not Chillagers should replace Pillagers in patrols in snowy biomes
+* :star: Do chillager patrols [`doChillagerPatrols`]: Whether or not Chillagers should replace Pillagers in patrols in snowy biomes
 * Strays carry frost arrows [`straysCarryFrostArrows`]: Whether or not Strays will carry Frost Tipped Arrows.
 * Heat drain per level of Enervation [`heatDrainPerLevel`]: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
 * Enervation heat drain efficiency [`heatDrainEfficiency`]: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
@@ -89,33 +93,41 @@ This config contains anything related to combat.
 * Frostologer max passive freezing percent (0-1) [`frostologerMaxPassiveFreezing`]: The highest scale at which passive freezing should apply to the Frostologer. 
 * Max Frost Bite Max Amplifier (inclusive) [`biterFrostBiteMaxAmplifier`]: The maximum level of Frost Bite to apply to players frozen by the Frost Wand when attacked by a Biter (inclusive)
 * Chillager fire damage multiplier [`chillagerFireDamageMultiplier`]: How much extra damage Chillagers take from fire
+* Fur upgrade generate chance [`furUpgradeTemplateGenerateChance`]: The chance of a fur upgrade template generating in an igloo chest. A percentage value from 0 to 1.
+* Ice Skate upgrade generate chance [`skateUpgradeTemplateGenerateChance`]: The chance of a fur upgrade template generating in a snowy village chest. A percentage value from 0 to 1.
 
 # Freezing Config
 
 This config contains all of the values associated with freezing.
 
-* Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
-* Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
-* Wind spawn strategy [`windSpawnStrategy`]: The strategy to be used when spawning freezing wind. One of `NONE`, `POINT`, or `ENTITY`. Defaults to `ENTITY`. See the [alternate strategies](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind#Alternative-Strategies) page on the Freezing Wind page.
+* :star: Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
+* :star: Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
+* Do snow packing from heavy entities [`doSnowPacking`]: Whether or not heavy entities should turn snow layers they step on into packed snow.
+* :star: Wind spawn strategy [`windSpawnStrategy`]: The strategy to be used when spawning freezing wind. One of `NONE`, `POINT`, or `ENTITY`. Defaults to `ENTITY`. See the [alternate strategies](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind#Alternative-Strategies) page on the Freezing Wind page for more information.
 * Do wind spawning in air [`spawnWindInAir`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn in the air
-* Do snow packing [`doSnowPacking`]: Whether or not heavy entities will pack the snow layers they step on
-* Wind spawn cap [`windSpawnCap`]: The maximum number of Freezing Wind entities allowed in the world
-* Wind destroys torches [`windDestroysTorches`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) can destroy open flames.
-* Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
+* Wind spawn rarity [`windSpawnRarity`]: Controls the chance of wind spawning when snowing. Higher values mean less wind. 
+* Wind spawn rarity [`windSpawnRarityThunder`]: Controls the chance of wind spawning in a thunder storm. Higher values mean less wind. 
+* Wind spawn cap per second [`windSpawnCapPerSecond`]: The maximum number of Freezing Wind events allowed to spawn per second
+* :star: Wind destroys torches [`windDestroysTorches`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) can destroy open flames.
+* :star: Max passive freezing percent (0-1) [`maxPassiveFreezingPercent`]: The maximum freezing scale at which passive freezing should apply.
 * Passive freezing wetness scale multiplier [`passiveFreezingWetnessScaleMultiplier`]: The `multiplier` variable in the [passive freezing calculation for wetness](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing#wetness).
 * Soak percent from splash water bottle (0-1) [`soakPercentFromWaterPotion`]: A 0-1 percentage of how wet splash water bottles should make a player.
 * Conduit Power warmth per tick [`conduitPowerWarmthPerTick`]: The amount of warmth gained from having the Conduit Power status effect whilst submerged in water.
 * Sun Lichen heat per level [`sunLichenHeatPerLevel`]: The amount of frost that Sun Lichen removes from entities per level of warmth (The levels are cold=0, cool=1, warm=2, hot=3).
+* Sun Lichen burn time [`sunLichenBurnTime`]: How long Sun Lichen should set entities on fire when overheating, in ticks.
 * Campfire warmth search size [`campfireWarmthSearchRadius`]: The box side length that campfires search to look for entities to warm.
 * Campfire warmth time [`campfireWarmthTime`]: The amount of time in ticks that Warmth granted by campfires should last
 * Freezing wind frost (per 5 ticks) [`freezingWindFrost`]: The frost rate of Freezing Wind per 5 ticks
 * Heat from hot floor (magma block, campfire) [`heatFromHotFloor`]: How much heat to apply per tick to entites standing on hot floor blocks, such as magma blocks
+* Start shivering when below temp [`shiverBelow`]: The temperature scale below which to have entities start shivering. Scale from -1 to +1.
+* :star: Shivering warmth per tick [`shiverWarmth`]: How much warmth shivering should apply per tick.
+* Stop shivering warmth below food level [`stopShiverWarmingBelowFoodLevel`]: The food level below which shivering should not apply heat. 
 
 # Icicle Config
 
 This config contains values associated with [icicles](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
 
-* Icicles form in weather [`iciclesFormInWeather`]: Whether Icicles should form during weather events.
+* :star: Icicles form in weather [`iciclesFormInWeather`]: Whether Icicles should form during weather events.
 * Become unstable chance [`becomeUnstableChance`]: The chance of an icicle block attempting to become unstable on random tick.
 * Grow chance [`growChance`]: The chance of an icicle block attempting to grow on random tick.
 * Grow chance during rain [`growChanceDuringRain`]: The chance of an icicle block attempting to grow on random tick when its raining.
@@ -134,20 +146,19 @@ This config contains values associated with [icicles](https://github.com/TheDeat
 
 This config contains all of the values associated with environmental temperature changes and effects.
 
-* Biome temperature multiplier [`biomeTemperatureMultiplier`]: The `mul` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing).
-* Passive freezing cutoff temp [`passiveFreezingCutoffTemp`]: The `cutoff` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing).
-* Night time temperature decrease [`nightTimeTemperatureDecrease`]: The global temperature decrease applied to all biomes at night. The `shift` parameter in the [passive temperature change calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing).
+* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Whether or not dry biomes, like deserts, should be cold at night.
+* :star: Cold biome base temperature change [`coldBiomeTemperatureChange`]: The base ambient temperature change pert tick of snowy biomes that are not freezing. 
+* :star: Freezing biome base temperature change [`freezingBiomeTemperatureChange`]: The base ambient temperature change pert tick of freezing biomes (belong to the biome tag `#frostiful:freezing_biomes`). 
+* Night time temperature shift [`nightTemperatureShift`]: The ambient temperature shift of cold biomes at night.
 * Rain wetness increase per tick [`rainWetnessIncrease`]: How many points to increase wetness by each tick when in the rain.
 * Touching water wetness increase per tick [`touchingWaterWetnessIncrease`]: How many points to increase wetness by each tick when touching, but not submerged in, water. 
 * Dry rate [`dryRate`]: How many points of wetness to remove each tick when not touching water in any way.
 * On fire dry rate [`onFireDryDate`]: How many points of wetness to remove each tick when on fire.
 * On fire warm rate [`onFireWarmRate`]: The amount of temperature per tick that should be added from entities that are on fire.
+* Powder snow freeze rate [`powderSnowFreezeRate`]: The per-tick temperature change of entities submerged in Powder Snow. 
 * Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Ultrawarm dimension warm rate [`ultrawarmWarmRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
-* Dry biome night temperature [`dryBiomeNightTemperature`]: The temperature at night in dry biomes (biomes where it does not rain). 
-* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Global toggle to disable dry biome freezing at night.
-* Powder snow freeze rate [`powderSnowFreezeRate`]: How much frost is added to an entity in powder snow per tick
 
 
 
