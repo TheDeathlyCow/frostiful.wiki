@@ -50,6 +50,7 @@ The Frostologer is not immune to freezing, rather they benefit from being cold. 
 * Speed II at 95% frost or more
 * Resistance III at 95% frost or more
 * Strength II at 95% frost or more
+* Regeneration III at 95% frost or more
 
 
 
