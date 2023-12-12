@@ -130,7 +130,6 @@ This config contains all of the values associated with freezing.
 This config contains values associated with [icicles](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
 
 * :star: Icicles form in weather [`iciclesFormInWeather`]: Whether Icicles should form during weather events.
-* :star: Enable dynamic temperature [`enableDynamicTemperature`]: Whether to have biomes automatically shift their temperature changes based on their "internal temperature". See [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing) for an explanation of the effects of this. Disabling this will break automatic temperature calculations with Fabric Seasons.  
 * Become unstable chance [`becomeUnstableChance`]: The chance of an icicle block attempting to become unstable on random tick.
 * Grow chance [`growChance`]: The chance of an icicle block attempting to grow on random tick.
 * Grow chance during rain [`growChanceDuringRain`]: The chance of an icicle block attempting to grow on random tick when its raining.
@@ -149,7 +148,8 @@ This config contains values associated with [icicles](https://github.com/TheDeat
 
 This config contains all of the values associated with environmental temperature changes and effects.
 
-* Do dry biome night freezing [`doDryBiomeNightFreezing`]: Whether or not dry biomes, like deserts, should be cold at night.
+* :star: Do dry biome night freezing [`doDryBiomeNightFreezing`]: Whether or not dry biomes, like deserts, should be cold at night.
+* Enable dynamic temperature [`enableDynamicTemperature`]: Whether to have biomes automatically shift their temperature changes based on their "internal temperature". See [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing) for an explanation of the effects of this. Disabling this will break automatic temperature calculations with Fabric Seasons.  
 * :star: Cold biome base temperature change [`coldBiomeTemperatureChange`]: The base ambient temperature change pert tick of snowy biomes that are not freezing. 
 * :star: Freezing biome base temperature change [`freezingBiomeTemperatureChange`]: The base ambient temperature change pert tick of freezing biomes (belong to the biome tag `#frostiful:freezing_biomes`). 
 * Night time temperature shift [`nightTemperatureShift`]: The ambient temperature shift of cold biomes at night.
