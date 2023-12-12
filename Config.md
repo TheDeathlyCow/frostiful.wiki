@@ -123,12 +123,14 @@ This config contains all of the values associated with freezing.
 * Start shivering when below temp [`shiverBelow`]: The temperature scale below which to have entities start shivering. Scale from -1 to +1.
 * :star: Shivering warmth per tick [`shiverWarmth`]: How much warmth shivering should apply per tick.
 * Stop shivering warmth below food level [`stopShiverWarmingBelowFoodLevel`]: The food level below which shivering should not apply heat. 
+* Warming food and drink Warmth duration (ticks) [`warmFoodWarmthTime`]: How many ticks Warmth should be applied for when consuming Warming foods. That is, food with the item tag `frostiful:warm_foods`. This tag is mainly used for integration with warming food and drinks from mods like Farmer's Delight. 
 
 # Icicle Config
 
 This config contains values associated with [icicles](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle).
 
 * :star: Icicles form in weather [`iciclesFormInWeather`]: Whether Icicles should form during weather events.
+* :star: Enable dynamic temperature [`enableDynamicTemperature`]: Whether to have biomes automatically shift their temperature changes based on their "internal temperature". See [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing) for an explanation of the effects of this. Disabling this will break automatic temperature calculations with Fabric Seasons.  
 * Become unstable chance [`becomeUnstableChance`]: The chance of an icicle block attempting to become unstable on random tick.
 * Grow chance [`growChance`]: The chance of an icicle block attempting to grow on random tick.
 * Grow chance during rain [`growChanceDuringRain`]: The chance of an icicle block attempting to grow on random tick when its raining.
@@ -160,6 +162,7 @@ This config contains all of the values associated with environmental temperature
 * Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Ultrawarm dimension warm rate [`ultrawarmWarmRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
+* Winter temperature shift [`winterTemperatureShift`]: A shift applied to biome temperature changes during Winter when Fabric Seasons is enabled.
 
 
 
