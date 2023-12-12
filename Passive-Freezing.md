@@ -12,6 +12,8 @@ Each biome in the game is automatically sorted into one of five different temper
     * If `doDryBiomeNightFreezing` is enabled in config and the biome has the tag `#frostiful:dry_biomes`, then the biome will also belong to this category. This tag includes deserts, badlands, savannas, and other biomes where it does not rain. This is to mimic a [real life effect](https://earthobservatory.nasa.gov/biome/biodesert.php) of how cold deserts get at night, but it can be disabled.
 5. Finally, if a biome meets none of the above conditions, it is considered "normal" and is never cold.
 
+An important note is that the cold and cool biome tags are empty by default. This is to allow Seasons mods to sort biomes into potentially warmer categories during the Summer/Dry Season. Only the dry and freezing biome tags are not empty by default.
+
 If you want to know the ambient temperature change at a particular location, you can use the command `/thermoo environment checktemperature ~ ~ ~`. 
 
 # Wetness
