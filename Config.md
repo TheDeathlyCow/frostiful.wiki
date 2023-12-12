@@ -149,7 +149,6 @@ This config contains values associated with [icicles](https://github.com/TheDeat
 This config contains all of the values associated with environmental temperature changes and effects.
 
 * :star: Do dry biome night freezing [`doDryBiomeNightFreezing`]: Whether or not dry biomes, like deserts, should be cold at night.
-* Enable dynamic temperature [`enableDynamicTemperature`]: Whether to have biomes automatically shift their temperature changes based on their "internal temperature". See [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing) for an explanation of the effects of this. Disabling this will break automatic temperature calculations with Fabric Seasons.  
 * :star: Cold biome base temperature change [`coldBiomeTemperatureChange`]: The base ambient temperature change pert tick of snowy biomes that are not freezing. 
 * :star: Freezing biome base temperature change [`freezingBiomeTemperatureChange`]: The base ambient temperature change pert tick of freezing biomes (belong to the biome tag `#frostiful:freezing_biomes`). 
 * Night time temperature shift [`nightTemperatureShift`]: The ambient temperature shift of cold biomes at night.
@@ -162,7 +161,8 @@ This config contains all of the values associated with environmental temperature
 * Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Ultrawarm dimension warm rate [`ultrawarmWarmRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
-* Winter temperature shift [`winterTemperatureShift`]: A shift applied to biome temperature changes during Winter when Fabric Seasons is enabled.
+* ❓ Winter temperature shift [`winterTemperatureShift`]: A shift applied to biome temperature changes during Winter when Fabric Seasons is enabled.
+* ❓ Is night cold in summer [`isNightColdInSummer`]: If true, nights will remain cold during Summer when Fabric Seasons is enabled.
 
 
 
