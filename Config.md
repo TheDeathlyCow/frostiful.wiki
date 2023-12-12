@@ -38,7 +38,7 @@ Some things in this mod can be configured through datapacks.
 * The biomes in which the Frostologer's Castle generate are `#frostiful:has_structure/frostologer_castle`. 
 * The biomes that freezing wind will spawn in all the time are controlled by the biome tag `#frostiful:freezing_wind_always_spawns`. 
 * The biomes that freezing wind will spawn in during storms are controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
-* The biomes that are extra cold, even during the day, are determined by `#frostiful:freezing_biomes`
+* For tags relating to biome temperatures, see [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing)
 
 ## Temperature Effects
 
