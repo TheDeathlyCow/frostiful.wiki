@@ -4,7 +4,7 @@ The Freezing mechanic of powder snow has been pretty much completely reworked: f
 
 # Freezing Data
 
-Frostiful uses [Cardinal Components API[(https://github.com/Ladysnake/Cardinal-Components-API) for temperature and wetness data, and the temperature data fully replaces the vanilla `TicksFrozen` data. Frost is now affected by a new attribute called Min Temperature (ID is `thermoo:generic.max_frost`). The minimum temperature that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as a multiplier of the vanilla amount of freezing ticks that an entity can have. Entities without this attribute (which are all non-living entities) have a minimum temperature of 0.
+Frostiful uses [Cardinal Components API](https://github.com/Ladysnake/Cardinal-Components-API) for temperature and wetness data, and the temperature data fully replaces the vanilla `TicksFrozen` data. Temperature is now affected by a new attribute called Min Temperature (ID is `thermoo:generic.max_frost`). The minimum temperature that an entity with this attribute can have is `140 * value_of_max_frost`. It is best to think of this attribute as a multiplier of the vanilla amount of freezing ticks that an entity can have. Entities without this attribute (which are all non-living entities) have a minimum temperature of 0.
 
 An important component to many aspects of temperature is the freezing/temperature scale. This is a percentage measurement of how cold an entity is. It is calculated as the entity's current temperature / their minimum temperature. 
 
