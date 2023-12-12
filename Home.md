@@ -48,22 +48,26 @@ This mod adds a couple of commands, mainly for debugging purposes, but they can 
 * [Commands added by Thermoo](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 * [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
 
+# Mod Integrations 
+
+* [Colorful Hearts](https://modrinth.com/mod/colorful-hearts) & [Overflowing Bars](https://modrinth.com/mod/overflowing-bars): Cold Hearts render on top of the new hearts from these mods
+* [Tips](https://modrinth.com/mod/tips): Added some Frostiful-specific tips
+* [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions): Descriptions are provided for Frostiful's enchantments
+* [Trinkets](https://modrinth.com/mod/trinkets): The Cloak of Frostology can be equipped in the Cape slot to not have any effect, and just be cosmetic item
+* [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric): Hot Cocoa provides the Warmth effect
+* [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite): Teas and warm foods provide the Warmth effect
+* [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight): Christmas Tea provides the Warmth effect
+* [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up): Truffle Hot Chocolate provides the Warmth effect
+* [Spectrum](https://modrinth.com/mod/spectrum): Hot Chocolate, Demon Tea, Restoration Tea, and Glistering Jelly Tea provide the Warmth effect
+* [Fabric Seasons](https://modrinth.com/mod/fabric-seasons): Winters in snowy and freezing biomes are *even colder* than normal. Freezing biomes are slightly warmer in Summer.
+
 # Compatibility
 
-Known compatibility issues and potential workarounds/fixes will be listed here as they become known. If you find a compatibility issue, feel free to raise an [issue](https://github.com/TheDeathlyCow/frostiful/issues) or tell me about it on my [Discord](https://discord.gg/aqASuWebRU) and I will add it here.
+While this mod is designed to be as compatible as possible with other mods, it is inevitable that sometimes issues will arise. Specific incompatibilities will be documented here as they become known.
 
-
-| Mod Name             | Problem                                               | Versions                                 | Fix or Workaround                                                                                                                      |
-| -------------------- | ----------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Lithium              | Mixin error                                           | Frostiful 0.1.0-0.2.1                    | Add the line `mixin.entity.fast_powder_snow_check=false` to Lithium's config in `lithium.properties`.                                  |
-| Origins              | Merling Origin freezes to death very quickly in water | Frostiful 0.1.0-0.2.1                    | Frostiful 0.2.2+ now natively works with the Merling Origin appropriately                                                              |
-| EnvironmentZ         | Both mods add a temperatue bar                        | All                                      | The mods don't seem to immediately crash when used together, however you should turn off passive freezing for Frostiful in the config. |
-| Immersive Weathering | Freezing Water is applied twice                       | All                                      | In Immersive Weathering's Common Config, set `water_increment` to 0.                                                                   |
-| Health Overlay       | Cold hearts not rendering                             | Frostiful 0.1.0-0.2.6                    | Frostiful 0.2.7+ now has native compatibility with Health Overlay                                                                      |
-| Lucky Blocks         | Crash on start up                                     | Tested for Frostiul 0.7.1+, likely all   | No fix at this time                                                                                                                    |
-| VanillaIcecreamFix   | Crash on start up                                     | Tested for Frostiul 0.7.1+, possibly all | No fix at this time                                                                                                                    |
-
-
+* [VanillaIcecreamFix](https://modrinth.com/mod/vanillaicecreamfix) -- Mixin error on start up causing crash.
+* [PyroFrost](https://modrinth.com/mod/pyrofrost) -- No crash, but PyroFrost has a temperature system different from Frostiful/Thermoo, so you will have 2 temperature bars.
+* [EnvironmentZ](https://modrinth.com/mod/environmentz) -- Same as PyroFrost.
 
 
 
