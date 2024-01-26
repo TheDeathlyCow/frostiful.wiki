@@ -4,7 +4,7 @@ Fur armour is used to decrease the impact of [Freezing](https://github.com/TheDe
 
 Fur Armour is crafted the same way any normal armour using _Fur Tufts_. Fur tufts are dropped by wild Wolves, Ocelots, and Polar Bears when they play fight. Puppies, kittens, and cubs will play fight much more often than their adult counterparts. Note: only *wild* wolves will playfight, tamed wolves will not.
 
-Polar Bears can be shared to get a fur tuft as well. However it hurts them and they don't like it :(
+Additionally, you can brush Polar Bears, Wolves, and Ocelots for Fur Tufts. However wild Wolves and Polar Bears don't like it when random people brush them!
 
 ## Upgrading
 
