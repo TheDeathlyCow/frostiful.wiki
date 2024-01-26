@@ -1,6 +1,6 @@
 Item Attribute Modifiers are a datapack category that can be used to specify attribute modifiers for the 'generic' version of *any* item. 'Generic' meaning the default version you get from the Creative Inventory/JEI, crafting or `/give` without specifying any NBT data. They are quite useful for adding Frost Resistance to modded armours from other mods, but they can be used to add (or change) attribute modifiers of *any* attribute for *any* item. 
 
-Note: This feature is deprecated and no longer supported. Prefer to use the item tags `#frostiful:warm_armor` and `#frostiful:very_warm_armor` instead. This functionality will be added to Thermoo in the future. 
+⚠️ Note: This feature is deprecated and no longer supported. Prefer to use the item tags `#frostiful:warm_armor` and `#frostiful:very_warm_armor` instead. This functionality will be added to Thermoo in the future. 
 
 # JSON Format
 
