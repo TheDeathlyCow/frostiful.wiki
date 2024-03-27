@@ -1,11 +1,10 @@
 Frostiful is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
-# ⚠️ Important Message ⚠️
+# Thermoo Integration 🌡️ 
 
-As of version 0.5, Frostiful now depends on [Thermoo](https://github.com/TheDeathlyCow/thermoo). Many of the parts of the config and datapack integration that were once here have been moved there. 
+Frostiful depends on [Thermoo](https://github.com/TheDeathlyCow/thermoo) for its temperature system. Many of the parts of Frostiful's datapack integration are documented there.
 
-* Thermoo tags: https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)
-* Thermoo temperature effects: https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)
+Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
 
 # Datapack Integration
 
