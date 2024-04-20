@@ -1,18 +1,18 @@
 **Frostiful** is a snow-focused mod that aims to expand the freezing mechanic introduced with powder snow in new and interesting ways. It adds new ways to become cold, rather than just falling into powder snow. It also adds ways of getting warm, rather than just not being in powder snow.
 
-# How to not die 
+# ❄️ How to not die 
 
 **You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and most other blocks that produces artificial light. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
 
-# Thermoo
+# 🌡️ Thermoo
 
 If you are interested in how temperature works under the hood, including passive freezing and temperature effects, see the Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
 
-# Configuration
+# ⚙️ Configuration
 
 This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
 
-# Blocks
+# 🧊 Blocks
 
 * [Icicle](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle)
 * [Sun Lichen](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen)
@@ -20,7 +20,7 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow)
 * [Cut Ice](https://github.com/TheDeathlyCow/frostiful/wiki/Cut-Ice)
 
-# Items
+# 🎒 Items
 
 * [Fur & Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
 * [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand)
@@ -30,25 +30,25 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Ice Skates & Armored Ice Skates](https://github.com/TheDeathlyCow/frostiful/wiki/Ice-Skates) 
 * [Frosty Armor Trim](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim) 
 
-# Entities
+# 🧟 Entities
 
 * [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
 * [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
 * [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
 * [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind)
 
-# Structures
+# 🏰 Structures
 
 * [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
 
-# Commands
+# 👨‍💻 Commands
 
 This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
 
 * [Commands added by Thermoo](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 * [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
 
-# Mod Integrations 
+# ⚙️ Mod Integrations 
 
 * [Colorful Hearts](https://modrinth.com/mod/colorful-hearts) & [Overflowing Bars](https://modrinth.com/mod/overflowing-bars): Cold Hearts render on top of the new hearts from these mods
 * [Tips](https://modrinth.com/mod/tips): Added some Frostiful-specific tips
