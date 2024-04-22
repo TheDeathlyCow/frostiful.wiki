@@ -37,6 +37,11 @@ This mod is very highly configurable. Detailed information about what each confi
 * [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
 * [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind)
 
+# 🪄 Enchantments and Status Effects
+
+* [Enchantments](./Enchantments)
+* [Status Effects](./Status-Effects)
+
 # 🏰 Structures
 
 * [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
