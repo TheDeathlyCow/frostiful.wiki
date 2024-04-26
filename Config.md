@@ -41,6 +41,11 @@ Some things in this mod can be configured through datapacks.
 * The biomes that freezing wind will spawn in during storms are controlled by the biome tag `#frostiful:freezing_wind_spawns_in_storms`. 
 * For tags relating to biome temperatures, see [Passive Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Passive-Freezing)
 
+### Enchantments
+
+* `#frostiful:frost_wand/enchanting_table` - what enchantments the [Frost Wand](./Frost-Wand) may receive randomly from the Enchanting Table
+* `#frostiful:frost_wand/anvil` - what enchantments can be applied to the Frost Wand with an anvil.
+
 ## Temperature Effects
 
 Temperature effects are data-driven as of 0.2.2. You can find information about their pack format on the [Temperature Effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects)
