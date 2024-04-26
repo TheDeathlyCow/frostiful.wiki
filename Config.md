@@ -107,6 +107,7 @@ This config contains all of the values associated with freezing.
 * :star: Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
 * :star: Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
 * Do snow packing from heavy entities [`doSnowPacking`]: Whether or not heavy entities should turn snow layers they step on into packed snow.
+* :star: Passive freezing tick interval [`passiveFreezingTickInterval`]: How many ticks occur between applying passive freezing. This is intended to be used to allow configuring passive freezing to work slower than it does by default. Setting less then or equal to 1 makes passive freezing occur every tick.
 * :star: Wind spawn strategy [`windSpawnStrategy`]: The strategy to be used when spawning freezing wind. One of `NONE`, `POINT`, or `ENTITY`. Defaults to `ENTITY`. See the [alternate strategies](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind#Alternative-Strategies) page on the Freezing Wind page for more information.
 * Do wind spawning in air [`spawnWindInAir`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn in the air
 * Wind spawn rarity [`windSpawnRarity`]: Controls the chance of wind spawning when snowing. Higher values mean less wind. 
