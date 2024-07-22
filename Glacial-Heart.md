@@ -1,0 +1,1 @@
+The Glacial Heart is a crafting ingredient dropped by the [Frostologer](./Frostologer) when they are killed by a player. It is used to craft the [Frost Wand](./Frost-Wand) and activate the [Cloak of Frostology](./Frostology-Cloak).
