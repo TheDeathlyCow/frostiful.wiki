@@ -2,7 +2,7 @@ Chillagers are hostile Illagers of the Frostology Clan that live in the [Frostol
 
 # Spawning
 
-Chillagers spawn in the Frostologer's Castle and in place of Pillagers in patrols in Snowy biomes (when enabled in config).   
+Chillagers spawn in the Frostologer's Castle, [Chillager Outposts](./Chillager-Outpost), and in place of Pillagers in patrols in Snowy biomes (when enabled in config).   
 
 They can sometimes spawn as Captains, and be used to trigger Raids.
 
