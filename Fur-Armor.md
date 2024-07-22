@@ -8,7 +8,7 @@ Additionally, you can brush Polar Bears, Wolves, and Ocelots for Fur Tufts. Howe
 
 ## Upgrading
 
-Chainmail Armour can be upgraded into Fur Padded Chainmail Armour with Fur Padding and a Fur Padded Chainmail Armour Upgrade Template in the Smithing table. This template can be found in Igloos and [Frostologer Castles](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle). The template is duplicated like other smithing templates, with [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) as its base material. 
+Chainmail Armour can be upgraded into Fur Padded Chainmail Armour with Fur Padding and a Fur Padded Chainmail Armour Upgrade Template in the Smithing table. This template can be found in Igloos, [Chillager Outposts](./Chillager-Outpost), and [Frostologer Castles](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle). The template is duplicated like other smithing templates, with [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) as its base material. 
 
 Fur Padding is the upgrade ingredient, and is crafted from Fur tufts. 
 
