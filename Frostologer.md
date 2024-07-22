@@ -1,11 +1,11 @@
-The Frostologer is an Illager miniboss, and leader of the Frostologer Clan of Illagers. They reside in a large castle in the Snowy Plains with their gang of [Chillagers](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager). The Frostologer is the only source of the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) and [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
+The Frostologer is an Illager miniboss, and leader of the Frostologer Clan of Illagers. They reside in a large castle in the Snowy Plains with their gang of [Chillagers](./Chillager). The Frostologer is the only source of the [Frost Wand](./Frost-Wand) and [Cloak of Frostology](./Frostology-Cloak)
 
-![](https://cdn.discordapp.com/attachments/297157792723238913/1165278590393393202/image.png?ex=65464541&is=6533d041&hm=997d5ce806ee12797ad0d96750db5eb6706e86750f000fc73e7e5914a4ad8149&)
+![frostologer](https://github.com/user-attachments/assets/3ef84ce0-ad80-4335-a4c3-363e98f803c1)
 The Frostologer in their Lair
 
 # Spawning
 
-One Frostologer will spawn in every [Frostologer Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle). 
+One Frostologer will spawn in every [Frostologer Castle](./Frostologers-Castle). 
 
 A Chillager will transform into a Frostologer when struck by Lightning.
 
@@ -27,7 +27,7 @@ The Frostologer's basic attack loop is starts by attempting to root their target
 
 ### Summon Biter
 
-The Frostologer will sometimes summon [Biters](https://github.com/TheDeathlyCow/frostiful/wiki/Biter) onto rooted entities. Biters will run up to the target and attack them to break their ice and apply [Frost Bite](https://github.com/TheDeathlyCow/frostiful/wiki/Status-Effects).
+The Frostologer will sometimes summon [Biters](./Biter) onto rooted entities. Biters will run up to the target and attack them to break their ice and apply [Frost Bite](./Status-Effects).
 
 ### Icicle Attack
 
@@ -35,7 +35,7 @@ The Frostologer can also summon 7-12 thrown icicles to damage rooted targets.
 
 ### Destroy Heat Sources
 
-When in a heated block, or when in combat, the Frostologer will attempt to destroy nearby heat (light) sources. Before the spell is cast, the Frostologer channels a blizzard, freezing all nearby entities by a massive amount. When the channel is complete, all light sources within 15 blocks are destroyed; turning into either Ice, Obsidian, [Frozen Torches](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch), or Air. While channeling, the Frostologer is immune to fire and projectiles.
+When in a heated block, or when in combat, the Frostologer will attempt to destroy nearby heat (light) sources. Before the spell is cast, the Frostologer channels a blizzard, freezing all nearby entities by a massive amount. When the channel is complete, all light sources within 15 blocks are destroyed; turning into either Ice, Obsidian, [Frozen Torches](./Frozen-Torch), or Air. While channeling, the Frostologer is immune to fire and projectiles.
 
 ## Freezing Effects
 
