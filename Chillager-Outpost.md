@@ -10,7 +10,7 @@ In the center of the outpost is a sculpture made of Ice and surrounding it is a 
 
 # Loot
 
-The Cartographer Igloo has a chest with an Explorer Map to the [Frostologer's Castle](./Frostologers-Castle), and Bottles O' Enchanting.
+The Cartographer Igloo has a chest with an Explorer Map to the [Frostologer's Castle](./Frostologers-Castle), and Bottles O' Enchanting. The Explorer Map is named in Illager Runes, but says in English "Snowy Castle Explorer Map".
 
 The Watch Tower has a chest at the top that has Arrows, [Glacial Arrows](./Icicle#usage), [Packed Snowballs](./Packed-Snow#packed-snowballs), and will always have 1 regular Goat Horn.
 
