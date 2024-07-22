@@ -1,12 +1,16 @@
-The Cloak of Frostology is a wearable cape item that can be used to reverse the effects of [Freezing](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing). 
+The Cloak of Frostology is a wearable cape item that can be used to invert the effects of [Freezing](./Freezing). 
 
 # Obtaining
 
-The Cloak of Frostology is dropped by the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) when they are killed by a player with a temperature scale above -15%. 
+An Inert Cloak of Frostology can be crafted from [Icicles](./Icicle) and [Fur Padding](./Fur-Armor).
+
+An Inert Cloak can be made into an Activated Cloak by combining it with a [Glacial Heart](./Glacial-Heart) in crafting. The Glacial Heart is dropped by the [Frostologer](./Frostologer).
 
 # Usage
 
-When equipped in the Chest slot, it gives the player -3 frost resistance and reverses many of the effects of Freezing. The player will gain benefit from freezing rather than being punished by it. 
+The Inert Cloak has an identical texture and appearance to the Activated Cloak, but it has no effects when worn. It is purely cosmetic. 
+
+When an Activated Cloak is equipped in a chest slot, it gives the player -3 frost resistance and inverts many of the effects of Freezing. The player will instead gain benefit from freezing rather than being punished by it. However, the Activated Cloak will always have Curse of Binding, so you really have to commit to wearing it! 
 
 It replaces normal freezing effects with the following effects when worn:
 
@@ -18,5 +22,3 @@ It replaces normal freezing effects with the following effects when worn:
 * Weakness I when at 33% freezing or less
 * Mining Fatigue I when at 25% freezing or less
 * Mining Fatigue II when at 1% freezing or less
-
-Note: With [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) installed, the Cloak of Frostology can be equipped in the 'Cape' slot to be purely cosmetic. 
