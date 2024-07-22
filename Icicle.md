@@ -24,7 +24,7 @@ Icicles can be thrown, applying damage and frost to the first entity it hits. Th
 
 ## Crafting
 
-Icicles can be used to craft Frost Tipped Arrows, which when fired from a Bow, Crossbow, or Dispener, will apply [frost](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing) to the first target struck.
+Icicles can be used to craft Glacial Arrows, which when fired from a Bow, Crossbow, or Dispener, will [chill](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing) the first target struck.
 
 The Icicle block itself is otherwise very similar to Pointed Dripstone. However, they are much weaker and can be broken by any projectile thrown at them. This makes clearing them with snowballs fairly easy to do. One notable difference is that they are also much more unstable than Pointed Dripstone.
 
