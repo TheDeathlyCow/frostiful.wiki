@@ -43,12 +43,20 @@ Some things in this mod can be configured through datapacks.
 
 ### Enchantments
 
-* `#frostiful:frost_wand/enchanting_table` - what enchantments the [Frost Wand](./Frost-Wand) may receive randomly from the Enchanting Table
-* `#frostiful:frost_wand/anvil` - what enchantments can be applied to the Frost Wand with an anvil.
+* `#frostiful:exclusive_set/heat_drain` - Heat-drain like enchantments that can't both be put on the same item at the same time.
+* `#frostiful:is_frosty` - if the player's boots are enchanted with this enchantment, then they gain no heat from hot floor. Only includes Frost Walker by default.
 
 ## Temperature Effects
 
 Temperature effects are data-driven as of 0.2.2. You can find information about their pack format on the [Temperature Effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects)
+
+## Armor Material Tags
+
+* `#thermoo:resistant_to_cold` - armour materials that are somewhat resistant to cold
+* `#thermoo:very_resistant_to_cold` - armour materials that are very resistant to cold
+
+This tags are defined in Thermoo, which you may want to read more about [here](https://github.com/TheDeathlyCow/thermoo/wiki/Armor-Materials-API).
+
 
 ## Item Attribute modifiers [Deprecated]
 
@@ -86,10 +94,6 @@ This config contains anything related to combat.
 
 * :star: Do chillager patrols [`doChillagerPatrols`]: Whether or not Chillagers should replace Pillagers in patrols in snowy biomes
 * Strays carry frost arrows [`straysCarryFrostArrows`]: Whether or not Strays will carry Frost Tipped Arrows.
-* Heat drain per level of Enervation [`heatDrainPerLevel`]: How much frost should be drained from enemies per level of the [Enervation Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments)
-* Enervation heat drain efficiency [`heatDrainEfficiency`]: What percentage of the heat drained by the Enervation enchantment should be given to the attacker. 
-* Ice Breaker damage per level [`iceBreakerDamagePerLevel`]: How much damage the [Ice Breaker Enchantment](https://github.com/TheDeathlyCow/frostiful/wiki/Enchantments) should do per level when breaking rooted entities.
-* Ice Breaker base damage [`iceBreakerBaseDamage`]: The base damage the Ice Breaker should apply when breaking rooted entities.
 * Max frost spell distance [`maxFrostSpellDistance`]: The maximum distance the spell cast by the [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand) should be able to go before exploding.
 * Frost Wand cool down (ticks) [`frostWandCooldown`]: The cooldown time (in ticks) of the Frost Wand spell.
 * Frost Wand root time (ticks) [`frostWandRootTime`]: The time the Rooted effect of the Frost Wand should last. 
@@ -104,6 +108,9 @@ This config contains anything related to combat.
 * Chillager fire damage multiplier [`chillagerFireDamageMultiplier`]: How much extra damage Chillagers take from fire
 * Fur upgrade generate chance [`furUpgradeTemplateGenerateChance`]: The chance of a fur upgrade template generating in an igloo chest. A percentage value from 0 to 1.
 * Ice Skate upgrade generate chance [`skateUpgradeTemplateGenerateChance`]: The chance of a fur upgrade template generating in a snowy village chest. A percentage value from 0 to 1.
+* Very protective Frost Resistance multiplier [`veryProtectiveFrostResistanceMultiplier`]: Multiplies the base frost resistance of [very protective armour materials](#Armor-Material-Tags)
+* Protective Frost Resistance multiplier [`protectiveFrostResistanceMultiplier`]: Multiplies the base frost resistance of [protective armour materials](#Armor-Material-Tags)
+
 
 # Freezing Config
 
