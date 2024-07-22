@@ -19,9 +19,10 @@
 ## 🎒 Items
 
 * [Fur & Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
+* [Glacial Heart](./Glacial-Heart)
 * [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand)
 * [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
-* [Frost Tipped Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
+* [Glacial Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
 * [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](https://github.com/TheDeathlyCow/frostiful/wiki/Ice-Skates) 
 * [Frosty Armor Trim](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim) 
@@ -40,6 +41,7 @@
 
 ## 🏰 Structures
 
+* [Chillager Outpost](./Chillager-Outpost)
 * [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
 
 ## ⚙️ Config
