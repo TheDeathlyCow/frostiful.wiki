@@ -176,8 +176,8 @@ This config contains all of the values associated with environmental temperature
 * Warmth per light level [`warmthPerLightLevel`]: The `warmth_per_light_level` paramter in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Minimum block light level for warmth [`minLightForWarmth`]: The `min_light_level` parameter during the day in the [block light warmth calculation](https://github.com/TheDeathlyCow/thermoo/wiki/Passive-Freezing)
 * Ultrawarm dimension warm rate [`ultrawarmWarmRate`]: The amount of warmth to apply in Ultrawarm dimensions like The Nether.
-* ❓ Winter temperature shift [`winterTemperatureShift`]: A shift applied to biome temperature changes during Winter when Fabric Seasons is enabled.
-* ❓ Is night cold in summer [`isNightColdInSummer`]: If true, nights will remain cold during Summer when Fabric Seasons is enabled.
+* ❓ Enable seasons integration [`enableSeasonsIntegration`]: Allows the passive temperature of biomes to change depending on the Season. Requires a Seasons mod like Fabric Seasons or Serene Seasons and [Thermoo Patches](https://modrinth.com/mod/thermoo-patches) to have any effect.
+
 
 
 
