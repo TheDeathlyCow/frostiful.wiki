@@ -1,5 +1,8 @@
 Frostiful is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
+> [!TIP]
+> Items that are most relevant to mod pack authors have been marked with :star:. 
+
 # Thermoo Integration 🌡️ 
 
 Frostiful depends on [Thermoo](https://github.com/TheDeathlyCow/thermoo) for its temperature system. Many of the parts of Frostiful's datapack integration are documented there.
@@ -58,8 +61,6 @@ Temperature effects are data-driven as of 0.2.2. You can find information about 
 # Base Config Files
 
 This documents the various global config options found in `[minecraft]/config/frostiful.json`. 
-
-Config options that may be more relevant to mod pack authors have been marked with :star:. 
 
 # [IMPORTANT] Update Config
 
