@@ -55,12 +55,6 @@ This tags are defined in Thermoo, which you may want to read more about [here](h
 
 Temperature effects are data-driven as of 0.2.2. You can find information about their pack format on the [Temperature Effects page](https://github.com/TheDeathlyCow/frostiful/wiki/Temperature-Effects)
 
-## Item Attribute modifiers [Deprecated]
-
-Datapacks can specify the base attribute modifiers for any item. This might be useful for adding Frost Resistance to armours from other mods. You can find information about them on the [Item Attribute Modifiers page](https://github.com/TheDeathlyCow/frostiful/wiki/Item-Attribute-Modifiers).
-
-Note: This feature is considered deprecated and no longer supported. Prefer to use the item tags `#frostiful:warm_armor` and `#frostiful:very_warm_armor` instead. This functionality will be added to Thermoo in the future. 
-
 # Base Config Files
 
 This documents the various global config options found in `[minecraft]/config/frostiful.json`. 
