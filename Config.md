@@ -23,8 +23,6 @@ Some things in this mod can be configured through datapacks.
 * When equipped in the feet slot of entities, items with the tag `frostiful:powder_snow_walkable` can be used to not sink in Powder Snow. The default tag includes leather and fur-type boots, and is available [here](https://github.com/TheDeathlyCow/frostiful/blob/main/src/main/resources/data/frostiful/tags/items/powder_snow_walkable.json)
 * Items that are considered icicles for the purpose of crafting are defined as having the tag `#c:icicles`. 
 * ⭐ Food and drink items that provide warmth have the tag `frostiful:warm_foods`. 
-* ⭐ Armors that provide a small amount of Frost Resistance (like Netherite Armor), can be given the tag `#frostiful:warm_armor`.
-* ⭐ Armors that provide a large amount of Frost Resistance (like Fur Armor), can be given the tag `#frostiful:very_warm_armor`. 
 
 ### Blocks
 
@@ -48,8 +46,8 @@ Some things in this mod can be configured through datapacks.
 
 ### Armor Materials
 
-* `#thermoo:resistant_to_cold` - armour materials that are somewhat resistant to cold
-* `#thermoo:very_resistant_to_cold` - armour materials that are very resistant to cold
+* :star: `#thermoo:resistant_to_cold` - armour materials that are somewhat resistant to cold
+* :star: `#thermoo:very_resistant_to_cold` - armour materials that are very resistant to cold
 
 This tags are defined in Thermoo, which you may want to read more about [here](https://github.com/TheDeathlyCow/thermoo/wiki/Armor-Materials-API).
 
