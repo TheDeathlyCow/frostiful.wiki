@@ -109,7 +109,6 @@ This config contains anything related to combat.
 This config contains all of the values associated with freezing.
 
 * :star: Do passive freezing [`doPassiveFreezing`]: Global toggle on whether passive freezing should be enabled. Both this config option and the gamerule `frostiful.doPassiveFreezing` must be true for passive freezing to take effect!
-* :star: Passive freezing tick interval [`passiveFreezingTickInterval`]: How many ticks should occur between applying frost to a player from the environment. Setting this to large values can be used to slow passive freezing down.
 * :star: Do wind spawning [`doWindSpawning`]: Whether or not [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) should spawn
 * Do snow packing from heavy entities [`doSnowPacking`]: Whether or not heavy entities should turn snow layers they step on into packed snow.
 * :star: Passive freezing tick interval [`passiveFreezingTickInterval`]: How many ticks occur between applying passive freezing. This is intended to be used to allow configuring passive freezing to work slower than it does by default. Setting less then or equal to 1 makes passive freezing occur every tick.
