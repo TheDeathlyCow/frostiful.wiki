@@ -1,5 +1,8 @@
 **Frostiful** is a snow-focused mod that aims to expand the freezing mechanic introduced with powder snow in new and interesting ways. It adds new ways to become cold, rather than just falling into powder snow. It also adds ways of getting warm, rather than just not being in powder snow.
 
+> [!NOTE]
+> This wiki reflects the content of Frostiful as of the latest 1.21.1 release. Some content shown here may not appear in game if you are on an older version (such as 1.20.1). There are NO PLANS to backport any features to 1.20.1. 
+
 # ❄️ How to not die 
 
 **You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and most other blocks that produces artificial light. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
