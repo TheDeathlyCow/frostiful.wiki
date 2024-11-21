@@ -1,4 +1,4 @@
-Chillagers are hostile Illagers of the Frostology Clan that live in the [Frostologer's Castle](./Frostologers-Castle). They are essentially a cold-variant of the Pillager. 
+Chillagers are hostile Illagers of the Frostology Clan that live in the [Frostologer's Castle](./Frostologers-Castle). They are a colder variant of the Pillager. 
 
 # Spawning
 
@@ -8,9 +8,9 @@ They can sometimes spawn as Captains, and be used to trigger Raids.
 
 # Drops
 
-Like Pillagers, Chillagers will sometimes drop their Crossbow when killed.
+Like Pillagers, Chillagers will sometimes drop their Crossbows when killed.
 
-If the Chillager is a Captain, then they will also drop an Ominous Banner and give the player Bad Omen. 
+If the Chillager is a Captain, they will also drop an Ominous Banner and an Ominous Bottle with a random amplifier. 
 
 # Behaviour
 
