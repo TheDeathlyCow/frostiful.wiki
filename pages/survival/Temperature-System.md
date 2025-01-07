@@ -132,7 +132,7 @@ Frost Resistance can be gained from Netherite, [Fur, and Fur Padded Chainmail Ar
 Freezing can be applied from many other sources. This list is non-exhaustive, as freezing sources are constantly being added to Frostiful.
 
 - **Freezing Wind**: [Freezing Wind](./Weather) will freeze players that it collides with.  
-- **Frostologer**: ** The [Frostologer](./Frostologer) will use freezing as one of its main attacks.
+- **Frostologer**: The [Frostologer](./Frostologer) will use freezing as one of its main attacks.
 - **Powder Snow**: Falling in Powder Snow will cool you just as quickly as it will in vanilla
 - **Glacial Arrows**: [Glacial Arrows](./Glacial-Arrow) will freeze entities on hit. These arrows are carried by Strays and [Chillagers](./Chillager). 
 - **Icicles**: Falling on [Icicles](./Icicle) will provide freezing.
