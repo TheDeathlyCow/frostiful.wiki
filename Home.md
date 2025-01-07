@@ -28,7 +28,7 @@
 * [Glacial Heart](./Glacial-Heart)
 * [Frost Wand](./Frost-Wand)
 * [Cloak of Frostology](./Cloak-of-Frostology)
-* [Glacial Arrow](./Icicle#usage)
+* [Glacial Arrow](./Glacial-Arrow)
 * [Packed Snowball](./Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](./Ice-Skates) 
 * [Frosty Armor Trim](./Frosty-Armor-Trim) 

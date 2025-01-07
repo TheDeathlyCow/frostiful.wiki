@@ -4,7 +4,7 @@ The icicle is a dangerous frozen block that grows in cold biomes when it snows. 
 
 Icicles will grow in overhangs near the surface during weather. They require a sufficient sun light level, to grow, and will only appear up to a few blocks below the surface on full-faced blocks. They will drop themselves in item form when mined with a silk touch pickaxe.
 
-Icicles drop from [Chillagers](./Chillager) and [Biters](./Biter).
+Icicles drop from [Biters](./Biter).
 
 Icicles can be found in the [Frostologer's Castle](./Frostologers-Castle).
 
