@@ -30,6 +30,7 @@
 * [Packed Snowball](./Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](./Ice-Skates) 
 * [Frosty Armor Trim](./Frosty-Armor-Trim) 
+* [Frozen Rod](./Frozen-Rod)
 
 ## 🧟 Entities
 
