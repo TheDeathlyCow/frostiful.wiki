@@ -23,3 +23,8 @@ It replaces the normal freezing effects with the following effects when worn:
 | -25% and above      | Mining Fatigue I, Weakness I              |
 | -75% and below      | Resistance I                              |
 | -99% and below      | Haste I                                   |
+
+# Appearance
+
+[[/images/frostology_cloak.png]]<br>
+Alex wearing a Cloak of Frostology
