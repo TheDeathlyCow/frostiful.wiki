@@ -136,4 +136,4 @@ Freezing can be applied from many other sources. This list is non-exhaustive, as
 - **Powder Snow**: Falling in Powder Snow will cool you just as quickly as it will in vanilla
 - **Glacial Arrows**: [Glacial Arrows](./Glacial-Arrow) will freeze entities on hit. These arrows are carried by Strays and [Chillagers](./Chillager). 
 - **Icicles**: Falling on [Icicles](./Icicle) will provide freezing.
-- **Packed Snowballs**: Being hit by a [Packed Snowball](./Packed-Snowball) will provide freezing.
+- **Packed Snowballs**: Being hit by a [Packed Snowball](./Packed-Snow) will provide freezing.
