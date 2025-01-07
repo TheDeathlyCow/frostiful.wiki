@@ -13,6 +13,8 @@
 * [Cut Ice](./Cut-Ice)
 * [Frozen Torch](./Frozen-Torch)
 * [Icicle](./Icicle)
+* [Icy Trial Spawner](./Icy-Trial-Spawner)
+* [Icy Vault](./Icy-Vault)
 * [Packed Snow](./Packed-Snow)
 * [Sun Lichen](./Sun-Lichen)
 
@@ -27,6 +29,7 @@
 * [Packed Snowball](./Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](./Ice-Skates) 
 * [Frosty Armor Trim](./Frosty-Armor-Trim) 
+* [Frozen Rod](./Frozen-Rod)
 
 ## 🧟 Entities
 

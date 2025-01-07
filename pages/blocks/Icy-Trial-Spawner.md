@@ -1,0 +1,2 @@
+
+The Icy Trial Spawner is a variant of the [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) with a bluer texture more appropriate for the [Frostologer's Castle](./Frostologers-Castle). It is otherwise identical to the Trial Spawner in every way.

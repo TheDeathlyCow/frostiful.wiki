@@ -16,6 +16,8 @@
 * [Cut Ice](./Cut-Ice)
 * [Frozen Torch](./Frozen-Torch)
 * [Icicle](./Icicle)
+* [Icy Trial Spawner](./Icy-Trial-Spawner)
+* [Icy Vault](./Icy-Vault)
 * [Packed Snow](./Packed-Snow)
 * [Sun Lichen](./Sun-Lichen)
 
