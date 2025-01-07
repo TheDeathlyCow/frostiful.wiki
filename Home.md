@@ -8,7 +8,7 @@
 ## ❄️ Survival (How to not die)
 
 * [Temperature system page](./Temperature-System): ⭐ How Temperature works with Frostiful, and how to not die.
-* [Freezing Wind](./Freezing-Wind)
+* [Weather](./Weather)
 * If you are interested in how temperature works under the hood, including passive freezing and temperature effects, see the Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
 
 

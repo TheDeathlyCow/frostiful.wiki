@@ -8,10 +8,6 @@ Icicles drop from [Chillagers](https://github.com/TheDeathlyCow/frostiful/wiki/F
 
 Icicles can be found in some chests in the [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology#Frostologers-Castle)
 
-## Weather
-
-When it snows, icicles will begin to randomly appear underneath overhangs, cave entrances, and other places with full-face block support near the surface of the world.
-
 ## Growth
 
 Icicles will grow by themselves over time. However, they grow much faster during rain/snow and thunder storms.  
