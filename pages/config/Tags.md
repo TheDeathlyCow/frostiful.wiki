@@ -18,7 +18,7 @@ Location: `data/frostiful/tags/armor_material`.
 
 This tags are defined in Thermoo, which you may want to read more about [here](https://github.com/TheDeathlyCow/thermoo/wiki/Armor-Materials-API).
 
-> [!WARN]
+> [!WARNING]
 > These tags are deprecated, it is preferred that you use a separate mod like [Item Components](https://modrinth.com/mod/item-components) to modify attributes of custom armours instead.
 
 # Banner Patterns
