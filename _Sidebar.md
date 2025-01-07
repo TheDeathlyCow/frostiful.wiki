@@ -24,7 +24,7 @@
 * [Fur Armor](./Fur-Armor)
 * [Glacial Heart](./Glacial-Heart)
 * [Frost Wand](./Frost-Wand)
-* [Cloak of Frostology](./Frostology-Cloak)
+* [Cloak of Frostology](./Cloak-of-Frostology)
 * [Glacial Arrow](./Icicle#usage)
 * [Packed Snowball](./Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](./Ice-Skates) 
