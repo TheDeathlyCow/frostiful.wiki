@@ -1,1 +1,0 @@
-The Frozen Torch is a torch-like block that emits no light. It is left after the [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer) casts their freezing spell on torches, or when [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind) collides with torches. It drops sticks when mined without silk touch.
