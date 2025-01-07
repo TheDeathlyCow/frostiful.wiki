@@ -3,7 +3,9 @@
 > [!TIP]
 > **TL;DR**: You get cold from being in dark and cold places, and you can warm up from being near block light sources. Being wet will also increase the speed at which you get colder.
 
-Frostiful replaces and greatly expands upon the power snow mechanic introduced in Minecraft 1.17. Freezing can now come from many sources in the world, not just the powder snow block. It also needs new effects and displays to better indicate exactly how cold you are. Freezing is also more permanent: the cold stays with you and you will need to seek out heat sources to recover from the cold. However, there are new ways of protecting yourself against the cold. The system is also highly configurable, and pretty much all of the numbers can be changed to suit your liking.
+Frostiful replaces and greatly expands upon the power snow mechanic introduced in Minecraft 1.17. Freezing can now come from many sources in the world, not just the powder snow block. Frostiful also adds new effects and displays to better indicate exactly how cold you are. 
+
+Freezing is now more permanent: the cold stays with you and you will need to seek out heat sources to recover from the cold. However, there are also new ways of protecting yourself against the cold. The system is also highly configurable, and pretty much all of the numbers can be changed to suit your liking.
 
 These are essentially two ways of getting cold in Frostiful: [passive freezing](#passive-freezing) from the environment, and [active freezing](#other-freezing-sources) from other sources like Powder Snow and combat.
 
@@ -109,8 +111,8 @@ The [Frostologer](./Frostologer) and the [Cloak of Frostology](./Cloak-of-Frosto
 
 Once cold, entities will remain cold until and must seek out heat. Some heat sources are provided below:
 
-- **Light Sources**: Most artificial light sources can provide heat. This includes torches, glowstone, campfires, lava, redstone lamps and more. Light-sourced heat increases with the strength of the light, and a minimum block light level of 5 is needed to provide heat. 
-- **Shivering**: When at least 50% cold, entities will begin to shiver. When shivering, a small amount of warmth is gained each tick. For players, this coems at the cost of hunger. When a player's hunger gets too low, they will continue to shiver but gain no warmth. 
+- **Light Sources**: Most artificial light sources can provide heat. This includes torches, glowstone, campfires, lava, redstone lamps and more. Light-sourced heat increases with the strength of the light, and a minimum block light level of 5 is needed to provide heat. This will automatically apply to modded light sources, too. No need to configure anything!
+- **Shivering**: When at least 50% cold, entities will begin to shiver. When shivering, a small amount of warmth is gained each tick. For players, this comes at the cost of hunger. When a player's hunger gets too low, they will continue to shiver but gain no warmth. 
 - **Sun Lichen**: Sun Lichen provides some warmth when stepped on to help players in the early game not immediately freeze to death in snowy biomes. See the [Sun Lichen page](./Sun-Lichen) for more details.
 - **Fire**: Being on fire will provide some warmth each tick. If the entity has Fire Resistance, the fire will be immediately extinguished even when the entity is a little cold (has temperature < 0). 
 - **Enchantments**: The Enervation and Curse of Frozen Touch enchantments transfer heat between the attacker and their victim. See the [Enchantments](./Enchantments) page for more detail.
