@@ -1,0 +1,1 @@
+The Glacial Heart is a crafting ingredient found in the vaults of the [Frostologer](./Frostologer) room of the [Frostologer's Castle](./Frostologers-Castle). It is used to craft the [Frost Wand](./Frost-Wand) and activate the [Cloak of Frostology](./Cloak-of-Frostology).
