@@ -48,7 +48,7 @@
 
 * [Config file](./Config)
 * [Datapack Tags](./Tags)
-
+* [Thermoo Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki)
 
 
 
