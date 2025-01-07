@@ -107,6 +107,8 @@ As entities get colder, they will face an increasing number of negative effects.
 
 The [Frostologer](./Frostologer) and the [Cloak of Frostology](./Cloak-of-Frostology) also have associated temperature effects of their own.
 
+Temperature effects are defined in Frostiful's datapack. You can see the default Temperature Effects [here](https://github.com/TheDeathlyCow/frostiful/tree/main/src/main/resources/data/frostiful/thermoo/temperature_effect). Documentation for the temperature effect format is available on the [Thermoo Wiki](https://github.com/TheDeathlyCow/thermoo/wiki).
+
 # Heating
 
 Once cold, entities will remain cold until and must seek out heat. Some heat sources are provided below:
