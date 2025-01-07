@@ -3,10 +3,6 @@ This page describes the various datapack tags used by Frostiful. It includes bot
 > [!TIP]
 > Items that are most relevant to mod pack authors have been marked with :star:
 
-
-> Items that are most relevant to mod pack authors have been marked with :star:. 
-
-
 # Armor Materials (deprecated)
 
 Location: `data/frostiful/tags/armor_material`.
