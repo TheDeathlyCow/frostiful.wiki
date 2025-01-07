@@ -3,6 +3,11 @@ The Frostologer is an Illager miniboss, and leader of the Frostologer Clan of Il
 ![frostologer](https://github.com/user-attachments/assets/3ef84ce0-ad80-4335-a4c3-363e98f803c1)
 The Frostologer in their Lair
 
+| 0% and below        | Increasing Speed, scales with how cold you are         | Frostologer only           |
+| 0% and below        | Increasing Attack Damage, scales with how cold you are | Frostologer only           |
+| -50% and below      | Resistance I, Strength I                               | Frostologer only           |
+| -95% and below      | Speed II, Resistance III, Regeneration III Strength II | Frostologer only           |
+
 # Spawning
 
 One Frostologer will spawn in every [Frostologer Castle](./Frostologers-Castle). 
