@@ -19,5 +19,7 @@ Stairs, slabs, and wall derivatives of Cut Ice blocks can be crafted as expected
 
 Cut Ice is mainly used for building and decoration. These blocks have the same slipperiness as their respective base block, however.
 
+All forms of Cut Ice may be used in [Ice Skating](./Ice-Skates).
+
 [[/images/cut_ice_block_set.png]]<br>
 The Cut Ice block set

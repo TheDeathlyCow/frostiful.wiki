@@ -12,12 +12,12 @@
 
 ## 🧊 Blocks
 
-* [Icicle](./Icicle)
-* [Sun Lichen](./Sun-Lichen)
-* [Frozen Torch](./Frozen-Torch)
-* [Packed Snow](./Packed-Snow)
-* [Cut Ice](./Cut-Ice)
 * [Brittle Ice](./Brittle-Ice)
+* [Cut Ice](./Cut-Ice)
+* [Frozen Torch](./Frozen-Torch)
+* [Icicle](./Icicle)
+* [Packed Snow](./Packed-Snow)
+* [Sun Lichen](./Sun-Lichen)
 
 ## 🎒 Items
 
