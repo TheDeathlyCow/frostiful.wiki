@@ -3,62 +3,59 @@
 > [!NOTE]
 > This wiki reflects the content of Frostiful as of the latest 1.21.1 release. Some content shown here may not appear in game if you are on an older version (such as 1.20.1). There are NO PLANS to backport any features to 1.20.1. 
 
-# ❄️ How to not die 
+# For Players
 
-**You become warm by being near block light sources**. This includes things like torches, campfires, glowstone, and most other blocks that produces artificial light. It does *not* include the sun/sky. There are still some other ways to get warm though, more information about them can be found on the [Freezing page](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing)
+## ❄️ Survival (How to not die)
 
-# 🌡️ Thermoo
+* [Temperature system page](./Temperature-System): ⭐ How Temperature works with Frostiful, and how to not die.
+* [Freezing Wind](./Freezing-Wind)
+* If you are interested in how temperature works under the hood, including passive freezing and temperature effects, see the Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
 
-If you are interested in how temperature works under the hood, including passive freezing and temperature effects, see the Thermoo wiki: https://github.com/TheDeathlyCow/thermoo/wiki/
 
-# ⚙️ Configuration
+## 🧊 Blocks
 
-This mod is very highly configurable. Detailed information about what each config option does can be found on the [Config page](https://github.com/TheDeathlyCow/frostiful/wiki/Config)
+* [Icicle](./Icicle)
+* [Sun Lichen](./Sun-Lichen)
+* [Frozen Torch](./Frozen-Torch)
+* [Packed Snow](./Packed-Snow)
+* [Cut Ice](./Cut-Ice)
+* [Brittle Ice](./Brittle-Ice)
 
-# 🧊 Blocks
+## 🎒 Items
 
-* [Icicle](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle)
-* [Sun Lichen](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen)
-* [Frozen Torch](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch)
-* [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow)
-* [Cut Ice](https://github.com/TheDeathlyCow/frostiful/wiki/Cut-Ice)
-
-# 🎒 Items
-
-* [Fur & Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
+* [Fur Tufts](./Fur-Tufts)
+* [Fur Armor](./Fur-Armor)
 * [Glacial Heart](./Glacial-Heart)
-* [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand)
-* [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
-* [Glacial Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
-* [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
-* [Ice Skates & Armored Ice Skates](https://github.com/TheDeathlyCow/frostiful/wiki/Ice-Skates) 
-* [Frosty Armor Trim](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim) 
+* [Frost Wand](./Frost-Wand)
+* [Cloak of Frostology](./Frostology-Cloak)
+* [Glacial Arrow](./Icicle#usage)
+* [Packed Snowball](./Packed-Snow) 
+* [Ice Skates & Armored Ice Skates](./Ice-Skates) 
+* [Frosty Armor Trim](./Frosty-Armor-Trim) 
 
-# 🧟 Entities
+## 🧟 Entities
 
-* [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
-* [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
-* [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
-* [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind)
+* [Frostologer](./Frostologer)
+* [Chillager](./Chillager)
+* [Biter](./Biter)
 
-# 🪄 Enchantments and Status Effects
+## 🪄 Enchantments and Status Effects
 
 * [Enchantments](./Enchantments)
 * [Status Effects](./Status-Effects)
 
-# 🏰 Structures
+## 🏰 Structures
 
 * [Chillager Outpost](./Chillager-Outpost)
-* [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
+* [Frostologer's Castle](./Frostologers-Castle)
 
-# 👨‍💻 Commands
+# ⚙️ For Mod Pack makers and developers
 
-This mod adds a couple of commands, mainly for debugging purposes, but they can also be used for datapacks.
+* [Config file](./Config)
+* [Datapack Tags](./Tags)
+* [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Frostiful uses. For the effects that are actually in Frostiful see [Temperature System](./Temperature-System#temperature-effects).
 
-* [Commands added by Thermoo](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
-* [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
-
-# ⚙️ Mod Integrations 
+## 🖥️ Mod Integrations 
 
 * [Tips](https://modrinth.com/mod/tips): Added some Frostiful-specific tips
 * [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions): Descriptions are provided for Frostiful's enchantments

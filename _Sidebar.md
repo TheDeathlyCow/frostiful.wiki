@@ -2,37 +2,37 @@
 
 * [Home](./Home)
 
-## ❄️ Survival 
+## ❄️ Survival (How to not die)
 
-* [Freezing](./Freezing)
-* [Passive Freezing](./Passive-Freezing)
-* [Temperature Effects](./Temperature-Effects)
+* [Temperature system page](./Temperature-System)
+* [Freezing Wind](./Freezing-Wind)
 
 ## 🧊 Blocks
 
-* [Icicle](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle)
-* [Sun Lichen](https://github.com/TheDeathlyCow/frostiful/wiki/Sun-Lichen)
-* [Frozen Torch](https://github.com/TheDeathlyCow/frostiful/wiki/Frozen-Torch)
-* [Packed Snow](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow)
-* [Cut Ice](https://github.com/TheDeathlyCow/frostiful/wiki/Cut-Ice)
+* [Icicle](./Icicle)
+* [Sun Lichen](./Sun-Lichen)
+* [Frozen Torch](./Frozen-Torch)
+* [Packed Snow](./Packed-Snow)
+* [Cut Ice](./Cut-Ice)
+* [Brittle Ice](./Brittle-Ice)
 
 ## 🎒 Items
 
-* [Fur & Fur Armor](https://github.com/TheDeathlyCow/frostiful/wiki/Fur-Armor)
+* [Fur Tufts](./Fur-Tufts)
+* [Fur Armor](./Fur-Armor)
 * [Glacial Heart](./Glacial-Heart)
-* [Frost Wand](https://github.com/TheDeathlyCow/frostiful/wiki/Frost-Wand)
-* [Cloak of Frostology](https://github.com/TheDeathlyCow/frostiful/wiki/Frostology-Cloak)
-* [Glacial Arrow](https://github.com/TheDeathlyCow/frostiful/wiki/Icicle#usage)
-* [Packed Snowball](https://github.com/TheDeathlyCow/frostiful/wiki/Packed-Snow) 
-* [Ice Skates & Armored Ice Skates](https://github.com/TheDeathlyCow/frostiful/wiki/Ice-Skates) 
-* [Frosty Armor Trim](https://github.com/TheDeathlyCow/frostiful/wiki/Frosty-Armor-Trim) 
+* [Frost Wand](./Frost-Wand)
+* [Cloak of Frostology](./Frostology-Cloak)
+* [Glacial Arrow](./Icicle#usage)
+* [Packed Snowball](./Packed-Snow) 
+* [Ice Skates & Armored Ice Skates](./Ice-Skates) 
+* [Frosty Armor Trim](./Frosty-Armor-Trim) 
 
 ## 🧟 Entities
 
-* [Frostologer](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologer)
-* [Chillager](https://github.com/TheDeathlyCow/frostiful/wiki/Chillager)
-* [Biter](https://github.com/TheDeathlyCow/frostiful/wiki/Biter)
-* [Freezing Wind](https://github.com/TheDeathlyCow/frostiful/wiki/Freezing-Wind)
+* [Frostologer](./Frostologer)
+* [Chillager](./Chillager)
+* [Biter](./Biter)
 
 ## 🪄 Enchantments and Status Effects
 
@@ -42,13 +42,13 @@
 ## 🏰 Structures
 
 * [Chillager Outpost](./Chillager-Outpost)
-* [Frostologer's Castle](https://github.com/TheDeathlyCow/frostiful/wiki/Frostologers-Castle)
+* [Frostologer's Castle](./Frostologers-Castle)
 
-## ⚙️ Config
+# ⚙️ Config
 
-* [Main Config Page](./Config)
-* [Thermoo Commands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
-* [`/root`](https://github.com/TheDeathlyCow/frostiful/wiki/Root-Command)
+* [Config file](./Config)
+* [Datapack Tags](./Tags)
+
 
 
 
