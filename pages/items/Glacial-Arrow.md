@@ -3,7 +3,7 @@ The Glacial Arrow is an arrow variant that freezes targets on hit.
 
 # Obtaining
 
-- **Mob Loot**: Glacial Arrows are dropped by the [Stray](https://minecraft.wiki/w/Stray).
+- **Mob Loot**: Glacial Arrows are dropped by the [Stray](https://minecraft.wiki/w/Stray). Strays will also be made to fire Glacial Arrows instead of Tipped Arrows of Slowness.
 - **Dungeon Loot**: Glacial Arrows can be found in the fletcher chest of the [Chillager Outpost](./Chillager-Outpost)
 - **Crafting**: Glacial Arrows can be crafted from combining arrows with [Icicles](./Icicle)
 
