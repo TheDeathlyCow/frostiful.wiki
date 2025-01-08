@@ -27,4 +27,4 @@ The Frosty Armor Trim Smithing Template is a Blue Ice template with a light blue
 
 
 [[/images/armor_trims.png]]<br>
-All of the new trim patterns on armor stands. Left to right: Snow Flake / Frosty / Glacial 
+All of the new trim patterns on armor stands. Left to right: Snow Man / Frosty / Glacial 
