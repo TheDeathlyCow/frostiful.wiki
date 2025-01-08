@@ -36,9 +36,9 @@
 
 ## 🧟 Entities
 
-* [Frostologer](./Frostologer)
-* [Chillager](./Chillager)
 * [Biter](./Biter)
+* [Chillager](./Chillager)
+* [Frostologer](./Frostologer)
 
 ## 🪄 Enchantments and Status Effects
 

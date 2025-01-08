@@ -23,7 +23,7 @@ The Frostologer will attack Iron Golems, Villagers, and Players. If near an Iron
 
 | Temperature Percent | Effect                                                 |
 | ------------------- | ------------------------------------------------------ |
-| 0% and below        | Increasing Speed, scales with how cold you are         |
+| 0% and below        | Increasing Speed, scales with how cold they are         |
 | 0% and below        | Increasing Attack Damage, scales with how cold you are |
 | -50% and below      | Resistance I, Strength I                               |
 | -95% and below      | Speed II, Resistance III, Regeneration III Strength II |
