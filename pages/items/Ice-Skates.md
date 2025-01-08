@@ -2,9 +2,11 @@ Ice Skates are a variant of Fur Boots that allow for much greater movement on ic
 
 # Obtaining
 
-Ice Skates can be obtained by applying an Iron Sword to either Fur Boots or Fur Padded Chainmail Boots using an Ice Skate Upgrade Template (found in snowy villages) in the Smithing Table. Note that Ice Skates cannot be upgraded to Armored Ice Skates, instead use Fur Padded Chanmail Boots to obtain that item.
+Ice Skates can be obtained by applying an Iron Sword to either Fur Boots or Fur Padded Chainmail Boots using an Ice Skate Upgrade Template in the Smithing Table. Note that Ice Skates cannot be upgraded to Armored Ice Skates, instead use Fur Padded Chanmail Boots to obtain that item.
 
 The upgrade template can be duplicated in a Crafting Table with 1 packed snow block, 2 diamonds, and 5 iron ingots.
+
+The upgrade template can be found in the basement chest of Igloos.
 
 # Usage
 
@@ -22,4 +24,5 @@ Ice Skates have a similar appearance to their fur armor counterparts, except for
 
 When skating, the 'bobbing' animation will be disabled. When not inputting any movement, you will glide and your limbs will freeze in place and not swing from movement, even if your character is still moving. 
 
-![A generic player skating on an icy river](https://github.com/TheDeathlyCow/frostiful/assets/53499406/85d0bfde-0e65-4c0f-a05f-f451ff880f9a)
+[[/images/ice_skating.png]]<br>
+Ari skating on an icy river
