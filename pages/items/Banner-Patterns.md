@@ -15,5 +15,3 @@ The Banner Patterns can be obtained from crafting, the [Chillager Outpost](./Chi
 
 [[/images/banner_patterns.png]]<br>
 All of the new banner patterns. Left to right: Snowflake / Icicle / Frostology 
-
-(TODO: FROSTOLOGY PATTERN WIP, ADD LATER)
