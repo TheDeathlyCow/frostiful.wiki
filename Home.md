@@ -23,16 +23,16 @@
 
 ## 🎒 Items
 
-* [Fur Tufts](./Fur-Tufts)
-* [Fur Armor](./Fur-Armor)
-* [Glacial Heart](./Glacial-Heart)
-* [Frost Wand](./Frost-Wand)
+* [Armor Trim Patterns](./Armor-Trim-Patterns) 
 * [Cloak of Frostology](./Cloak-of-Frostology)
-* [Glacial Arrow](./Glacial-Arrow)
-* [Packed Snowball](./Packed-Snow) 
-* [Ice Skates & Armored Ice Skates](./Ice-Skates) 
-* [New Armor Trim Patterns](./Armor-Trim-Patterns) 
+* [Frost Wand](./Frost-Wand)
 * [Frozen Rod](./Frozen-Rod)
+* [Fur Armor](./Fur-Armor)
+* [Fur Tufts](./Fur-Tufts)
+* [Glacial Arrow](./Glacial-Arrow)
+* [Glacial Heart](./Glacial-Heart)
+* [Ice Skates & Armored Ice Skates](./Ice-Skates) 
+* [Packed Snowball](./Packed-Snow) 
 
 ## 🧟 Entities
 
