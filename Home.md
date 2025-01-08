@@ -21,6 +21,7 @@
 ## 🎒 Items
 
 * [Armor Trim Patterns](./Armor-Trim-Patterns) 
+* [Banner Patterns](./Banner-Patterns)
 * [Cloak of Frostology](./Cloak-of-Frostology)
 * [Frost Wand](./Frost-Wand)
 * [Frozen Rod](./Frozen-Rod)
