@@ -1,6 +1,8 @@
 The Chillager Outpost is a small generated structure found in Snowy Plains and Ice Spikes biomes. They are manned with a small contingent of [Chillagers](./Chillager). This contingent does not respawn when killed. Chillager Outposts are a good way of finding [the Frostologer's Castle](./Frostologers-Castle).
 
-![chillager_outpost](https://github.com/user-attachments/assets/66373ac9-fb57-4c16-afe2-f01aa7cfa036)
+[[/images/chillager_outpost.png]]<br>
+
+The Chillager Outpost
 
 # Generation
 
@@ -10,10 +12,10 @@ In the center of the outpost is a sculpture made of Ice and surrounding it is a 
 
 # Loot
 
-The Cartographer Igloo has a chest with an Explorer Map to the [Frostologer's Castle](./Frostologers-Castle), and Bottles O' Enchanting. The Explorer Map is named in Illager Runes, but says in English "Snowy Castle Explorer Map".
+The Cartographer Igloo has a chest with an Explorer Map to the [Frostologer's Castle](./Frostologers-Castle), [Curse of Frozen Touch](./Enchantments) enchanted books, Bottles O' Enchanting. The Explorer Map is named in Illager Runes, but says in English "Snowy Castle Explorer Map".
 
-The Watch Tower has a chest at the top that has Arrows, [Glacial Arrows](./Icicle#usage), [Packed Snowballs](./Packed-Snow#packed-snowballs), and will always have 1 regular Goat Horn.
+The Watch Tower has a chest at the top that has Arrows, [Glacial Arrows](./Glacial-Arrow), [Packed Snowballs](./Packed-Snow), and regular Goat Horns.
 
-The Smith Igloo will have a chest with a [Fur Upgrade Template](./Fur-Armor#upgrading) and a piece of Chainmail armour. 
+The Smith Igloo will have a chest with Chainmail armour, [Fur Tufts](./Fur-Tufts), [Fur Upgrade Template](./Fur-Armor), and [Snow Man armor trim Smithing templates](./Armor-Trim-Patterns).
 
-The Fletcher Igloo will have Arrows, Glacial Arrows, Crossbows, Regular Goat Horns, and Packed Snowballs.
+The Fletcher Igloo will have Arrows, Glacial Arrows, Crossbows, Regular Goat Horns, Packed Snowballs, and [Fur Padded Upgrade Templates](./Fur-Armor).
