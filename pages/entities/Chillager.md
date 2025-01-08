@@ -11,6 +11,12 @@ Icy Trial Spawners in the Frostologer's Castle with a [Cut Blue Ice](./Cut-Ice) 
 
 will only spawn 1 Frostologer per player. Ominous Icy Trial Spawners will summon 4 Frostologers + 2 per player, with up to 2 Frostologers + 2 per player alive at a time.
 
+## Base Attributes
+
+Same as a Pillager, except:
+- Min temperature: 45 (-6300 temperature points)
+- Frost Resistance: 10 (100%)
+
 # Drops
 
 Like Pillagers, Chillagers will sometimes drop their Crossbows when killed.

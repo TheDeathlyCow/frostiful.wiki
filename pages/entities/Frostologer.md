@@ -9,6 +9,16 @@ Regular Icy Trial Spawners will only spawn 1 Frostologer per player. Ominous Icy
 
 A Chillager will transform into a Frostologer when struck by Lightning.
 
+## Base Attributes
+
+Same as other hostile mobs, except:
+- Movement speed: 0.5
+- Follow range: 32
+- Max health: 150 (75 hearts)
+- Min temperature: 45 (-6300 temperature points)
+- Max temperature: 0
+- [Ice Break Damage](./Enchantments): 5
+
 # Drops 
 
 The Frostologer will drop 1-2 [Frozen Rods](./Frozen-Rod) when killed by a player, scaling with Looting.
