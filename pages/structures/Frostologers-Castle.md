@@ -1,10 +1,6 @@
 
 The Frostologer's Castle is a randomly generated structure found in Snowy Plains and Ice Spikes biomes and is the home of the Frostology Clan of Illagers. The structure consists of a large keep surrounded by walls made from [Packed Snow](./Packed-Snow). The Keep will always generate groups of [Chillagers](./Chillager) on the walls, and is dotted with Vaults and Trial Spawners.
 
-[[/images/frostologer_castle.png]]<br>
-
-The Frostologer Castle
-
 # Generation
 
 Frostologer Castles generate in snowy plains biomes and ice spikes biomes. It can be located with `/locate structure frostiful:frostologer_castle`. They are usually rather large, and dominate a landscape. They are as rare as Woodland Mansions, but can be located with an explorer map from a [Chillager Outpost](./Chillager-Outpost).
