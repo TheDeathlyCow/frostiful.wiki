@@ -28,7 +28,7 @@
 * [Glacial Arrow](./Glacial-Arrow)
 * [Packed Snowball](./Packed-Snow) 
 * [Ice Skates & Armored Ice Skates](./Ice-Skates) 
-* [Frosty Armor Trim](./Frosty-Armor-Trim) 
+* [Frosty Armor Trim](./Armor-Trim-Patterns) 
 * [Frozen Rod](./Frozen-Rod)
 
 ## 🧟 Entities
