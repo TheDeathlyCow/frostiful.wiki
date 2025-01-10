@@ -1,4 +1,4 @@
-The Chillager Outpost is a small generated structure found in Snowy Plains and Ice Spikes biomes. They are manned with a small contingent of [Chillagers](./Chillager). This contingent does not respawn when killed. Chillager Outposts are a good way of finding [the Frostologer's Castle](./Frostologers-Castle).
+The Chillager Outpost is a small generated structure found in snowy biomes. They are manned with a small contingent of [Chillagers](./Chillager). This contingent does not respawn when killed. Chillager Outposts are a good way of finding [the Frostologer's Castle](./Frostologers-Castle).
 
 [[/images/chillager_outpost.png]]<br>
 
