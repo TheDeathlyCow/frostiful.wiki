@@ -87,7 +87,7 @@ All of the following temperature mods should not be used with Frostiful (note th
 * Homeostatic
 * Metabolism
 
-For the mods that add thirst - Dehydration works with Frostiful and does not add a temperature system.
+For the mods that add thirst - [Dehydration](https://modrinth.com/mod/dehydration) works with Frostiful and does not add a temperature system.
 
 
 
