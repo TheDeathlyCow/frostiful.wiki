@@ -70,11 +70,22 @@ Some modded warm foods will provide [Warmth](./Status-Effects). This can be conf
 
 # Compatibility
 
-While this mod is designed to be as compatible as possible with other mods, it is inevitable that sometimes issues will arise. Specific incompatibilities will be documented here as they become known.
+While this mod is designed to be as compatible as possible with other mods, it is inevitable that issues will arise. Specific incompatibilities will be documented here as they become known.
 
-* [PyroFrost](https://modrinth.com/mod/pyrofrost) -- No crash, but PyroFrost has a temperature system different from Frostiful/Thermoo, so you will have 2 temperature bars.
-* [EnvironmentZ](https://modrinth.com/mod/environmentz) -- Same as PyroFrost.
-* [Thermite](https://modrinth.com/mod/thermite) -- Same as PyroFrost.
+* [Hephaestus / Tinker's Construct](https://github.com/Alpha-s-Stuff/TinkersConstruct): Temperature bar not showing up. **FIX:** set `extraHeartRenderer` to `false` in the `mantle-client.toml` config.
+
+## Other Temperature Mods
+
+Most other temperature mods do not work with Frostiful's temperature system and likely never will. Running Frostiful with these mods is redundant as they also add their own temperature system in addition to Frostiful. These mods may technically run together, however if you want to have a warm temperature system with Frostiful I would recommend using [Scorchful](https://modrinth.com/mod/scorchful) instead, as it was made to work together with Frostiful.
+
+All of the following temperature mods should not be used with Frostiful (note that list is not exhaustive, these are just the ones I've heard of):
+* PyroFrost
+* EnvironmentZ
+* Thermite
+* Tough as Nails
+* Cold Sweat
+* Homeostatic
+* Metabolism
 
 
 
