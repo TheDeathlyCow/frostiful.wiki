@@ -62,8 +62,8 @@ The exact tags used to determine a biome's 'temperature category' changes depend
 | --------------------------------------- | ----------------------------------------------- |
 | `frostiful:temperature/spring/normal`   | Stony peaks                                     |
 | `frostiful:temperature/spring/cool`     | Taigas, Extreme Hills                           |
-| `frostiful:temperature/spring/cold`     | All Snowy biomes                                |
-| `frostiful:temperature/spring/freezing` | Ice Spikes, Frozen Peaks, other Icy biomes      |
+| `frostiful:temperature/spring/cold`     | All Snowy biomes and Mountain Slopes            |
+| `frostiful:temperature/spring/freezing` | Icy biomes (like Ice Spikes) and Mountain Peaks |
 | `frostiful:temperature/summer/normal`   | Stony peaks                                     |
 | `frostiful:temperature/summer/cool`     | All Cold biomes from Spring                     |
 | `frostiful:temperature/summer/cold`     | All Freezing biomes from Spring                 |
