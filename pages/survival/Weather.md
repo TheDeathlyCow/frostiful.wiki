@@ -10,6 +10,8 @@ Freezing Wind is a new Weather effect that can extinguish open flames and push t
 
 Freezing wind will appear high up in the air in all biomes with increasing frequency the higher up you go. Closer to the ground, freezing wind can only spawn in select biomes. It will always spawn in mountain biomes, regardless of weather conditions. It will spawn in colder biomes only when it rains or snows. When it is thundering, freezing wind will spawn more often. The biomes that freezing wind appears in can be configured with [tags](./Tags).
 
+Freezing Wind will only appear in biomes with a [temperature](./Temperature-System) at or below 10°C.
+
 ## Behaviour
 
 Freezing Wind will always travel from East to West, pushing entities it encounters and blowing out certain light source blocks. After a few seconds, it will dissipate. Freezing Wind that spawns in the air will last three times as long. If it collides with a player using Elytra, it will blow them much further. 

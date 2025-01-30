@@ -58,6 +58,7 @@ Location: `data/frostiful/tags/worldgen/biome`.
 | :star: `#frostiful:freezing_blacklist_biomes`    | Biomes that can never be cold                                       | Nether and End biomes                                                             |
 | `#frostiful:freezing_wind_always_spawns`         | Biomes where freezing wind will always appear on the ground         | Mountains and windswept biomes                                                    |
 | `#frostiful:freezing_wind_spawns_in_storms`      | Biomes where freezing wind will appear on the ground in storms      | Snowy and hilly biomes                                                            |
+| `#frostiful:freezing_wind_never_spawns`          | Biomes that freezing wind will never spawn in                       | Nether and End biomes                                                             |
 | Seasonal temperature tags                        | Categorizes biome temperature based on season                       | See the [Temperature System page](./Temperature-System#seasonal-temperature-tags) |
 
 # Damage Types
