@@ -97,6 +97,8 @@ Wetness values can be read or adjusted using the command `/thermoo soaking`
 
 If Scorchful is installed, Frostiful's soaking and drying mechanics will be automatically disabled.
 
+Wetness can also be accumulated from the Snow. When an entity enters a warm or interior area after being recently exposed to snow, it will melt and make the entity wet. This applies even if Scorchful is installed.
+
 # Temperature Effects
 
 As entities get colder, they will face an increasing number of negative effects.

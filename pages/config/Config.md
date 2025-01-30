@@ -109,6 +109,7 @@ This config contains all of the values associated with environmental temperature
 * Warmth per light level `warmthPerLightLevel`: How much temperature per tick is added to entities in an area per light level.
 * Minimum block light level for warmth `minLightForWarmth`: The minimum light level needed to an area to be warm.
 * Ultrawarm dimension warm rate `ultrawarmWarmRate`: The amount of warmth to apply in Ultrawarm dimensions like The Nether (does nothing if Scorchful is installed).
+* Maximum snow accumulation ticks `maxSnowAccumulationTicks`: Controls how much many ticks of snow can be accumulated on entities that will melt off them when they go inside or enter a warm area. Set to 0 to disable this feature.
 * :star: Enable seasons integration `enableSeasonsIntegration`: Allows the passive temperature of biomes to change depending on the Season. Requires a Seasons mod like Fabric Seasons or Serene Seasons and [Thermoo Patches](https://modrinth.com/mod/thermoo-patches) to have any effect. If disabled, then the Season will always be treated as being like Spring.
 
 
