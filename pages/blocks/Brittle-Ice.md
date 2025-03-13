@@ -1,3 +1,5 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Frostiful:Brittle_Ice
 
 Brittle Ice is a weak form of Ice that will break when stepped on.
 
