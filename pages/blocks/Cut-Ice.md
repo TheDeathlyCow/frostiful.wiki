@@ -5,6 +5,9 @@ Ice Panes are cut from regular Ice. They act like any regular glass pane, except
 
 # Cut Ice
 
+> [!WARNING]
+> This section has been partially moved to https://modded.wiki/w/Frostiful:Cut_Blue_Ice
+
 Cut Packed Ice and Cut Blue Ice are blocks that are basically identical to their respective base block, except that they are 'cut' up into smaller pieces such as stairs, slabs, and walls.
 
 # Obtaining
