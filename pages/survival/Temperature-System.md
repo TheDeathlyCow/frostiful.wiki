@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Frostiful:Temperature_System
+
 # Temperature System - Freezing
 
 > [!TIP]
