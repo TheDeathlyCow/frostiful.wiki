@@ -1,3 +1,6 @@
+> [!NOTE]
+> This wiki is currently in the process of being migrated to a new host. You can find the new wiki at: https://modded.wiki/w/Mod:Frostiful
+
 **Frostiful** is a snow-focused mod that aims to expand the freezing mechanic introduced with powder snow in new and interesting ways. It adds new ways to become cold, rather than just falling into powder snow. It also adds ways of getting warm, rather than just not being in powder snow.
 
 # For Players
