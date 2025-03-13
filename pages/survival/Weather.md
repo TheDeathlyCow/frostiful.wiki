@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Frostiful:Weather
+
 Frostiful adds a few new weather effects to snowy biomes.
 
 # Icicles
