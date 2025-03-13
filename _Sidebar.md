@@ -5,7 +5,7 @@
 ## ❄️ Survival (How to not die)
 
 * [Temperature system page](./Temperature-System)
-* [Freezing Wind](./Freezing-Wind)
+* [Weather](./Weather)
 
 ## 🧊 Blocks
 
