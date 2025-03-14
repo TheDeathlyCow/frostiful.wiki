@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has moved to https://frostiful.thedeathlycow.com/config/
+
 Frostiful is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
 > [!TIP]
