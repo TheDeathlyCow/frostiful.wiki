@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has moved to https://frostiful.thedeathlycow.com/tags/
+
 This page describes the various datapack tags used by Frostiful. It includes both new tags added by Frostiful, and tags from Thermoo that Frostiful appends to.
 
 > [!TIP]
