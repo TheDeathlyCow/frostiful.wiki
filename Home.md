@@ -53,6 +53,9 @@
 
 # ⚙️ For Mod Pack makers and developers
 
+> [!WARNING]
+> This section has moved to https://frostiful.thedeathlycow.com/
+
 * [Config file](./Config)
 * [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Frostiful uses. For the effects that are actually in Frostiful see [Temperature System](./Temperature-System#temperature-effects).
