@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Frostiful:Icicle
+
 The icicle is a dangerous frozen block that grows in cold biomes when it snows. They are similar to Pointed Dripstone, but with a few extra mechanics for freezing.
 
 # Obtaining
