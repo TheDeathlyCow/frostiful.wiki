@@ -1,5 +1,5 @@
 > [!WARNING]
-> This section has been split and partially moved to https://modded.wiki/w/Frostiful:Cut_Blue_Ice, and https://modded.wiki/w/Frostiful:Cut_Packed_Ice
+> This section has been split moved to https://modded.wiki/w/Frostiful:Cut_Blue_Ice, and https://modded.wiki/w/Frostiful:Cut_Packed_Ice
 
 # Ice Pane
 
