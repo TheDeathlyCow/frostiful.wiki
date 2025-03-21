@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to: https://modded.wiki/w/Frostiful:Cloak_of_Frostology
+
 The Cloak of Frostology is a wearable cape item that can be used to invert the effects of [Freezing](./Freezing). 
 
 # Obtaining
